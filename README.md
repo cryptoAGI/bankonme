@@ -45,7 +45,8 @@ the collection has been frozen since. → [Full explanation](EXPLANATION.md)
 | **452** | public repositories |
 | **23** | bankonme originals ([list](REPOMAP.md#original-repositories)) |
 | **429** | forks |
-| **59** | forks whose upstream is gone: possibly the last public copies ([list](REPOMAP.md#forks-that-outlived-their-upstream)) |
+| **58** | forks whose upstream is gone: possibly the last public copies ([list](REPOMAP.md#forks-that-outlived-their-upstream)) |
+| **1** | fork blocked by GitHub since 2016-03-07: [cgminer-binaries](REPOMAP.md#blocked-by-github) |
 
 ### Categories
 

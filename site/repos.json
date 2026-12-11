@@ -164,7 +164,7 @@
 {"n": "ccminer", "c": "Mining: Miners, Pools & Stratum", "d": "Christian Buchner's & Christian H.'s CUDA miner project", "o": false, "u": "cbuchner1/ccminer", "l": "C++", "cr": "2015-03-20", "p": "2014-06-15", "s": 0},
 {"n": "cgminer", "c": "Mining: Miners, Pools & Stratum", "d": "MaxCoin cgminer - mine using your GPU", "o": false, "u": "Max-Coin/cgminer", "l": "C", "cr": "2014-04-15", "p": "2014-02-09", "s": 0},
 {"n": "cgminer-3.7.2-kalroth", "c": "Mining: Miners, Pools & Stratum", "d": "Kalroth's personal cgminer 3.7.2 branch", "o": false, "u": "Kalroth/cgminer-3.7.2-kalroth", "l": "C", "cr": "2014-11-26", "p": "2014-03-23", "s": 0},
-{"n": "cgminer-binaries", "c": "Mining: Miners, Pools & Stratum", "d": "cgminer binary downloads for Fedora 18 x86_64, RPi ARM_32, Xubuntu 11.04 x86_64", "o": false, "u": "", "l": "", "cr": "2014-07-25", "p": "2014-06-21", "s": 0},
+{"n": "cgminer-binaries", "c": "Mining: Miners, Pools & Stratum", "d": "cgminer binary downloads for Fedora 18 x86_64, RPi ARM_32, Xubuntu 11.04 x86_64", "o": false, "u": "", "l": "", "cr": "2014-07-25", "p": "2014-06-21", "s": 0, "b": true},
 {"n": "CoiniumServ", "c": "Mining: Miners, Pools & Stratum", "d": "Next-gen crypto currency mining pool software", "o": false, "u": "bonesoul/CoiniumServ", "l": "C#", "cr": "2015-09-20", "p": "2015-03-13", "s": 0},
 {"n": "cpuminer", "c": "Mining: Miners, Pools & Stratum", "d": "CPU miner for bitcoin", "o": false, "u": "", "l": "C", "cr": "2014-05-25", "p": "2012-12-06", "s": 0},
 {"n": "cpuminer-multi", "c": "Mining: Miners, Pools & Stratum", "d": "Multi-algo CPUMiner & Reference Cryptonote Miner (JSON-RPC 2.0)", "o": false, "u": "", "l": "C", "cr": "2016-04-19", "p": "2015-08-06", "s": 0},

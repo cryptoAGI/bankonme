@@ -5,7 +5,7 @@
 **Source:** [github.com/bankonme](https://github.com/bankonme) · **Site:** [bankon.me (archived 2021-11-30)](https://web.archive.org/web/20211130152831/http://bankon.me/) · [bankon.pythai.net](https://bankon.pythai.net)  
 **This map:** [cryptoAGI/bankonme](https://github.com/cryptoAGI/bankonme) · [README](README.md) · [Explanation](EXPLANATION.md) · [CSV](bankonme-repomap.csv) · [Browsable site](site/index.html) · [Raw data](data/)
 
-**452 public repositories**: 23 original, 429 forks, of which 59 have lost their upstream. Created 2014-04-15 (first repo) → 2022-09-04 (last repo); **frozen since**. Snapshot taken 2026-12-11.
+**452 public repositories**: 23 original, 429 forks, of which 58 have lost their upstream and 1 is blocked by GitHub. Created 2014-04-15 (first repo) → 2022-09-04 (last repo); **frozen since**. Snapshot taken 2026-12-11.
 
 Every repository name links to its bankonme copy; every *Forked from* entry links to the upstream project.
 
@@ -30,7 +30,7 @@ Every repository name links to its bankonme copy; every *Forked from* entry link
 | [Altcoins, Privacy Coins & Other Chains](#altcoins-privacy-coins--other-chains) | 44 |
 | [General Dev Tools & Frameworks](#general-dev-tools--frameworks) | 34 |
 | [Original repositories](#original-repositories) | 23 |
-| [Forks that outlived their upstream](#forks-that-outlived-their-upstream) | 59 |
+| [Forks that outlived their upstream](#forks-that-outlived-their-upstream) | 58 |
 
 ## Original repositories
 
@@ -77,7 +77,6 @@ The project these were forked from is no longer on GitHub, so the bankonme copy 
 | [bitid](https://github.com/bankonme/bitid) | Bitcoin Authentication Open Protocol | — | 2016-04-12 |
 | [bitpay-c-keyutils](https://github.com/bankonme/bitpay-c-keyutils) | Provides required cryptographic functions to use the BitPay 2.0 API | C | 2015-08-24 |
 | [bitsquare](https://github.com/bankonme/bitsquare) | The decentralized bitcoin exchange | Java | 2016-05-06 |
-| [cgminer-binaries](https://github.com/bankonme/cgminer-binaries) | cgminer binary downloads for Fedora 18 x86_64, RPi ARM_32, Xubuntu 11.04 x86_64 | — | 2014-07-25 |
 | [CHIP-SDK](https://github.com/bankonme/CHIP-SDK) | — | Ruby | 2015-08-17 |
 | [cjdns](https://github.com/bankonme/cjdns) | non-hierarchical scaling decentralized network | Assembly | 2015-08-24 |
 | [coinbase-php](https://github.com/bankonme/coinbase-php) | PHP wrapper for the Coinbase API | PHP | 2014-04-18 |
@@ -130,6 +129,10 @@ The project these were forked from is no longer on GitHub, so the bankonme copy 
 | [yagna](https://github.com/bankonme/yagna) | An open platform and marketplace for distributed computations | — | 2021-03-17 |
 | [zfs](https://github.com/bankonme/zfs) | ZFS on Linux - the official OpenZFS implementation for Linux. | C | 2018-09-14 |
 | [zksync](https://github.com/bankonme/zksync) | zkSync: trustless scaling and privacy engine for Ethereum | — | 2021-03-22 |
+
+### Blocked by GitHub
+
+- [cgminer-binaries](https://github.com/bankonme/cgminer-binaries): cgminer binary downloads for Fedora 18 x86_64, RPi ARM_32, Xubuntu 11.04 x86_64. Forked 2014-07-25; blocked by GitHub (terms of service) since 2016-03-07. GitHub's REST API still counts it, GraphQL omits it, and it cannot be opened, so its upstream cannot be read.
 
 [↑ Back to index](#index)
 
@@ -375,7 +378,7 @@ The project these were forked from is no longer on GitHub, so the bankonme copy 
 | [ccminer](https://github.com/bankonme/ccminer) | Christian Buchner's & Christian H.'s CUDA miner project | [cbuchner1/ccminer](https://github.com/cbuchner1/ccminer) | C++ | 2015-03-20 |
 | [cgminer](https://github.com/bankonme/cgminer) | MaxCoin cgminer - mine using your GPU | [Max-Coin/cgminer](https://github.com/Max-Coin/cgminer) | C | 2014-04-15 |
 | [cgminer-3.7.2-kalroth](https://github.com/bankonme/cgminer-3.7.2-kalroth) | Kalroth's personal cgminer 3.7.2 branch | [Kalroth/cgminer-3.7.2-kalroth](https://github.com/Kalroth/cgminer-3.7.2-kalroth) | C | 2014-11-26 |
-| [cgminer-binaries](https://github.com/bankonme/cgminer-binaries) | cgminer binary downloads for Fedora 18 x86_64, RPi ARM_32, Xubuntu 11.04 x86_64 | fork (upstream gone) | — | 2014-07-25 |
+| [cgminer-binaries](https://github.com/bankonme/cgminer-binaries) | cgminer binary downloads for Fedora 18 x86_64, RPi ARM_32, Xubuntu 11.04 x86_64 | blocked by GitHub (terms of service) since 2016-03-07 | — | 2014-07-25 |
 | [CoiniumServ](https://github.com/bankonme/CoiniumServ) | Next-gen crypto currency mining pool software | [bonesoul/CoiniumServ](https://github.com/bonesoul/CoiniumServ) | C# | 2015-09-20 |
 | [cpuminer](https://github.com/bankonme/cpuminer) | CPU miner for bitcoin | fork (upstream gone) | C | 2014-05-25 |
 | [cpuminer-multi](https://github.com/bankonme/cpuminer-multi) | Multi-algo CPUMiner & Reference Cryptonote Miner (JSON-RPC 2.0) | fork (upstream gone) | C | 2016-04-19 |

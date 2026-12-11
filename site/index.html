@@ -73,7 +73,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:24px}
 <header class="band hero"><div class="in">
 <h1>bankonme: 452 repositories, mapped</h1>
 <p>Every public repository in <a href="https://github.com/bankonme">github.com/bankonme</a>, an archive of early Bitcoin, payments, privacy and secure-OS code collected from 2014 to 2022 and frozen since. Tiles are repositories; orange tiles are bankonme's own.</p>
-<div class="figs" id="figs"><div><b>452</b><span>repositories</span></div><div><b>23</b><span>original</span></div><div><b>429</b><span>forks</span></div><div><b>59</b><span>forks whose upstream is gone</span></div><div><b>2014–2022</b><span>active years</span></div></div>
+<div class="figs" id="figs"><div><b>452</b><span>repositories</span></div><div><b>23</b><span>original</span></div><div><b>429</b><span>forks</span></div><div><b>58</b><span>forks whose upstream is gone</span></div><div><b>1</b><span>blocked by GitHub</span></div><div><b>2014–2022</b><span>active years</span></div></div>
 </div></header>
 <section class="band"><div class="in">
 <h2>The stacks</h2>
@@ -100,7 +100,7 @@ const $=s=>document.querySelector(s);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const GH='https://github.com/';
 let R=[],st={q:'',cat:'',lang:'',orig:false,gone:false,sort:'cr',dir:-1};
-const kind=r=>r.o?'o':(r.u?'':'g');
+const kind=r=>r.o?'o':(r.u||r.b?'':'g');
 const load=async()=>{
   try{
     const res=await fetch('repos.json');R=await res.json();
@@ -122,11 +122,11 @@ const sync=()=>{$('#q').value=st.q;$('#cat').value=st.cat;$('#lang').value=st.la
   document.querySelectorAll('th').forEach(t=>{if(t.dataset.k===st.sort)t.setAttribute('aria-sort',st.dir>0?'ascending':'descending');else t.removeAttribute('aria-sort')});};
 const render=()=>{
   const q=st.q.trim().toLowerCase();
-  let rs=R.filter(r=>(!st.cat||r.c===st.cat)&&(!st.lang||(st.lang==='—'?!r.l:r.l===st.lang))&&(!st.orig||r.o)&&(!st.gone||(!r.o&&!r.u))&&
+  let rs=R.filter(r=>(!st.cat||r.c===st.cat)&&(!st.lang||(st.lang==='—'?!r.l:r.l===st.lang))&&(!st.orig||r.o)&&(!st.gone||(!r.o&&!r.u&&!r.b))&&
     (!q||[r.n,r.d,r.u,r.l,r.c].join(' ').toLowerCase().includes(q)));
   const k=st.sort;rs=rs.slice().sort((a,b)=>String(a[k]||'').localeCompare(String(b[k]||''),undefined,{sensitivity:'base'})*st.dir||a.n.localeCompare(b.n));
   $('#count').textContent=`Showing ${rs.length} of ${R.length} repositories`;
-  $('#rows').innerHTML=rs.length?rs.map(r=>`<tr><td class="n"><a href="${GH}bankonme/${encodeURIComponent(r.n)}">${esc(r.n)}</a>${r.o?'<span class="tag">original</span>':''}<div class="cat">${esc(r.c)}</div></td><td class="d">${esc(r.d)||'—'}</td><td class="u">${r.u?`<a href="${GH}${esc(r.u)}">${esc(r.u)}</a>`:(r.o?'—':'<span class="tag g">deleted upstream</span>')}</td><td class="l">${esc(r.l)||'—'}</td><td class="y">${esc(r.cr)}</td></tr>`).join(''):'<tr><td colspan="5" class="empty">No repositories match. Clear the search or filters.</td></tr>';
+  $('#rows').innerHTML=rs.length?rs.map(r=>`<tr><td class="n"><a href="${GH}bankonme/${encodeURIComponent(r.n)}">${esc(r.n)}</a>${r.o?'<span class="tag">original</span>':''}<div class="cat">${esc(r.c)}</div></td><td class="d">${esc(r.d)||'—'}</td><td class="u">${r.u?`<a href="${GH}${esc(r.u)}">${esc(r.u)}</a>`:(r.o?'—':(r.b?'<span class="tag g">blocked by GitHub since 2016-03-07</span>':'<span class="tag g">deleted upstream</span>'))}</td><td class="l">${esc(r.l)||'—'}</td><td class="y">${esc(r.cr)}</td></tr>`).join(''):'<tr><td colspan="5" class="empty">No repositories match. Clear the search or filters.</td></tr>';
   save();
 };
 const set=p=>{Object.assign(st,p);sync();render()};
@@ -139,7 +139,7 @@ document.querySelector('thead').addEventListener('click',e=>{const t=e.target.cl
 $('#map').addEventListener('click',e=>{const h=e.target.closest('button.h');if(!h)return;const c=h.parentElement.dataset.c;set({cat:st.cat===c?'':c});
   if(st.cat)$('#catalogue').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
 const tip=$('#tip');
-const show=(a,x,y)=>{const r=R.find(r=>r.n===a.dataset.n);if(!r)return;tip.innerHTML=`<b>${esc(r.n)}</b>${esc(r.d)||'No description'}${r.u?`<br>Forked from ${esc(r.u)}`:''}`;tip.style.display='block';
+const show=(a,x,y)=>{const r=R.find(r=>r.n===a.dataset.n);if(!r)return;tip.innerHTML=`<b>${esc(r.n)}</b>${esc(r.d)||'No description'}${r.u?`<br>Forked from ${esc(r.u)}`:(r.b?'<br>Blocked by GitHub since 2016-03-07':'')}`;tip.style.display='block';
   const w=tip.offsetWidth,h=tip.offsetHeight;tip.style.left=Math.min(x+14,innerWidth-w-8)+'px';tip.style.top=(y+h+20>innerHeight?y-h-14:y+16)+'px'};
 $('#map').addEventListener('mouseover',e=>{const a=e.target.closest('.tiles a');if(a)show(a,e.clientX,e.clientY)});
 $('#map').addEventListener('mousemove',e=>{const a=e.target.closest('.tiles a');if(a)show(a,e.clientX,e.clientY);else tip.style.display='none'});

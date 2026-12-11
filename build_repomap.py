@@ -27,6 +27,7 @@ OV={"cold-storage":"Bitcoin Wallets","cryptonote-generator":"Altcoins, Privacy C
 "pycoin":"Bitcoin Core, Libraries & Tools","node-bitcoincharts":"Bitcoin Core, Libraries & Tools","EasyBitcoin-PHP":"Bitcoin Core, Libraries & Tools","coinwidget.com":"Bitcoin Core, Libraries & Tools",
 "masterchain-world":"Bitcoin Wallets","Moneychanger":"Bitcoin Wallets","opentxs":"Bitcoin Core, Libraries & Tools","openclerk":"Bitcoin Core, Libraries & Tools","Autotip":"Bitcoin Core, Libraries & Tools",
 "BitPenny-Client":"Mining: Miners, Pools & Stratum","stealth.js":"Bitcoin Core, Libraries & Tools","lnwallet-atom":"Bitcoin Wallets",".github.io":"bankonme Home"}
+BLOCKED={'cgminer-binaries':'blocked by GitHub (terms of service) since 2016-03-07'}
 def cat(n,desc):
     if n in OV: return OV[n]
     s=n.lower()
@@ -38,7 +39,7 @@ def cat(n,desc):
 rows=[]
 for r in d:
     rows.append(dict(name=r['name'],category=cat(r['name'],r['description']),description=(r['description'] or '').strip().replace('|','\\|').replace('\n',' '),
-      url=r['html_url'],fork='fork' if r['fork'] else 'original',upstream=par.get(r['name'],''),language=r['language'] or '',
+      url=r['html_url'],fork='fork' if r['fork'] else 'original',upstream=par.get(r['name'],''),note=BLOCKED.get(r['name'],''),language=r['language'] or '',
       created=r['created_at'][:10],pushed=r['pushed_at'][:10],stars=r['stargazers_count']))
 order=["bankonme Home"]+[c for c,_ in CATS]+["General Dev Tools & Frameworks"]
 rows.sort(key=lambda x:(order.index(x['category']),x['name'].lower()))
@@ -50,8 +51,9 @@ o.append("> *bankon.me — privacy, integrity and security for your personal ban
 o.append("**Source:** [github.com/bankonme](https://github.com/bankonme) · **Site:** [bankon.me (archived 2021-11-30)](https://web.archive.org/web/20211130152831/http://bankon.me/) · [bankon.pythai.net](https://bankon.pythai.net)  ")
 o.append("**This map:** [cryptoAGI/bankonme](https://github.com/cryptoAGI/bankonme) · [README](README.md) · [Explanation](EXPLANATION.md) · [CSV](bankonme-repomap.csv) · [Browsable site](site/index.html) · [Raw data](data/)\n")
 orig=[x for x in rows if x['fork']=='original']
-gone=[x for x in rows if x['fork']!='original' and not x['upstream']]
-o.append(f"**{len(rows)} public repositories**: {len(orig)} original, {len(rows)-len(orig)} forks, of which {len(gone)} have lost their upstream. Created 2014-04-15 (first repo) → 2022-09-04 (last repo); **frozen since**. Snapshot taken 2026-12-11.\n")
+gone=[x for x in rows if x['fork']!='original' and not x['upstream'] and not x['note']]
+blk=[x for x in rows if x['note']]
+o.append(f"**{len(rows)} public repositories**: {len(orig)} original, {len(rows)-len(orig)} forks, of which {len(gone)} have lost their upstream and {len(blk)} is blocked by GitHub. Created 2014-04-15 (first repo) → 2022-09-04 (last repo); **frozen since**. Snapshot taken 2026-12-11.\n")
 o.append("Every repository name links to its bankonme copy; every *Forked from* entry links to the upstream project.\n")
 o.append("## Index\n")
 o.append("| Category | Repos |\n|---|---:|")
@@ -71,6 +73,9 @@ o.append("The project these were forked from is no longer on GitHub, so the bank
 o.append("| Repository | Description | Language | Created |\n|---|---|---|---|")
 for x in sorted(gone,key=lambda x:x['name'].lower()):
     o.append(f"| [{x['name']}]({x['url']}) | {x['description'] or '—'} | {x['language'] or '—'} | {x['created']} |")
+o.append("\n### Blocked by GitHub\n")
+for x in blk:
+    o.append(f"- [{x['name']}]({x['url']}): {x['description']}. Forked {x['created']}; {x['note']}. GitHub's REST API still counts it, GraphQL omits it, and it cannot be opened, so its upstream cannot be read.")
 o.append("\n[↑ Back to index](#index)\n")
 for c in order:
     sub=[x for x in rows if x['category']==c]
@@ -78,7 +83,7 @@ for c in order:
     o.append(f"\n## {c}\n\n*{len(sub)} repositories*\n")
     o.append("| Repository | Description | Forked from | Lang | Created |\n|---|---|---|---|---|")
     for x in sub:
-        up=f"[{x['upstream']}](https://github.com/{x['upstream']})" if x['upstream'] else ('**original**' if x['fork']=='original' else 'fork (upstream gone)')
+        up=f"[{x['upstream']}](https://github.com/{x['upstream']})" if x['upstream'] else ('**original**' if x['fork']=='original' else (x['note'] if x['note'] else 'fork (upstream gone)'))
         o.append(f"| [{x['name']}]({x['url']}) | {x['description'] or '—'} | {up} | {x['language'] or '—'} | {x['created']} |")
     o.append("\n[↑ Back to index](#index)\n")
 o.append("\n---\n\nMap of [github.com/bankonme](https://github.com/bankonme), kept at [github.com/cryptoAGI/bankonme](https://github.com/cryptoAGI/bankonme). Why the collection exists: [EXPLANATION.md](EXPLANATION.md).")

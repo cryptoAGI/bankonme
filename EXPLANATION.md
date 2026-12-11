@@ -116,9 +116,12 @@ map records it as it stood on **2026-12-11**:
 - **92% was gathered in 2014–2015** (416 of 452 repositories).
 - **23 repositories are bankonme's own work.** They are listed in
   [REPOMAP.md › Original repositories](REPOMAP.md#original-repositories).
-- **59 forks have outlived their upstream.** The project they copied is gone
+- **58 forks have outlived their upstream.** The project they copied is gone
   from GitHub, so these may be the last public copies. They are listed in
   [REPOMAP.md › Forks that outlived their upstream](REPOMAP.md#forks-that-outlived-their-upstream).
+- **One fork is blocked by GitHub.** [cgminer-binaries](REPOMAP.md#blocked-by-github)
+  (forked 2014-07-25) has been blocked under GitHub's terms of service since
+  2016-03-07. It still counts among the 452, but no one can open it.
 - **Push dates older than 2014** (back to 2010) are inherited: a fork keeps
   the history of the project it copied. Creation dates are when bankonme took
   each copy.
