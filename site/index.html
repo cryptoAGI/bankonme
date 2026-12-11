@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>bankonme repo map</title>
+<meta name="claude:search" content="A searchable map of every public repository in the bankonme GitHub organization, 452 repos from 2014 to 2022. A grid of tiles, one per repository and grouped into categories such as wallets, mining, Ripple, privacy and payment APIs, sits above a filterable table with descriptions, upstream forks, languages and links. Works like a library catalogue or archive index for an early cryptocurrency code collection.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: archival, exact, quietly proud: a catalogue of a collection.
+   IDEA: a library's map of stacks, one shelf per subject, one tile per repo.
+   PICTURE: the full 452-tile map, grouped by category; originals glow orange.
+   COLOUR and TYPE: sky field, white, deep ink, orange for originals; Outfit + Inter.
+   LAYOUT: sky band with title and figures, the map beneath, then search + catalogue table. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1726);--ink:light-dark(#10223a,#e6eef7);--mute:light-dark(#4d5f78,#9fb2c8);
+--sky:#4fb3e8;--skyd:light-dark(#2f8fc4,#3a9bd2);--skyl:light-dark(#d9eef9,#16324d);--or:#ff7a1a;--line:light-dark(#e3e9f0,#1f3550);--card:light-dark(#f6f9fc,#0f1f33);--bandink:#10223a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+a{color:inherit}
+h1,h2{font-family:Outfit,Inter,sans-serif;font-weight:600;line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,5vw,52px)}h2{font-size:clamp(24px,3vw,32px)}
+.hero{background:var(--sky);color:var(--bandink)}
+.hero p{max-width:62ch;margin:14px 0 0;font-size:17px}
+.hero a{font-weight:600}
+.figs{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:28px}
+.figs div{display:flex;flex-direction:column}
+.figs b{font:600 clamp(28px,4vw,40px)/1 Outfit,sans-serif}
+.figs span{font-size:14px}
+.map{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,272px),1fr));gap:22px 28px;margin-top:22px}
+.shelf button.h{all:unset;cursor:pointer;display:flex;justify-content:space-between;gap:8px;width:100%;font-size:14px;font-weight:600;padding:4px 0;border-bottom:2px solid var(--line);margin-bottom:8px;min-height:32px;align-items:end}
+.shelf button.h:focus-visible{outline:2px solid var(--or);outline-offset:3px}
+.shelf.on button.h{border-color:var(--or)}
+.shelf .h i{font-style:normal;color:var(--mute);font-weight:500}
+.tiles{display:flex;flex-wrap:wrap;gap:3px}
+.tiles a{width:14px;height:14px;border-radius:3px;background:var(--sky);display:block;transition:transform .12s}
+.tiles a.g{background:transparent;box-shadow:inset 0 0 0 2px var(--skyd)}
+.tiles a.o{background:var(--or)}
+.tiles a:hover,.tiles a:focus-visible{transform:scale(1.5);outline:none;position:relative;z-index:1}
+.dim .tiles a{opacity:.25}.dim .on .tiles a{opacity:1}
+.key{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:14px;color:var(--mute);margin-top:14px}
+.key span{display:inline-flex;align-items:center;gap:7px}
+.key s{width:12px;height:12px;border-radius:3px;background:var(--sky);display:inline-block}
+.key s.g{background:transparent;box-shadow:inset 0 0 0 2px var(--skyd)}.key s.o{background:var(--or)}
+#tip{position:fixed;pointer-events:none;background:var(--bandink);color:#fff;font-size:13px;padding:8px 10px;border-radius:6px;max-width:300px;z-index:9;display:none}
+#tip b{display:block;font-size:14px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:18px 0 6px}
+input,select{font:16px Inter,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;min-height:44px}
+input{flex:1 1 260px}
+input:focus-visible,select:focus-visible,.tools button:focus-visible{outline:2px solid var(--or);outline-offset:1px}
+.tools button{font:500 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.tools button[aria-pressed=true]{background:var(--or);border-color:var(--or);color:#10223a}
+#count{font-size:14px;color:var(--mute);margin:6px 0 10px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-size:13px;font-weight:600;color:var(--mute);padding:8px 10px;border-bottom:2px solid var(--line);cursor:pointer;white-space:nowrap}
+th[aria-sort]::after{content:" ↓"}th[aria-sort=ascending]::after{content:" ↑"}
+td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+td.n a{font-weight:600;text-decoration:none;color:var(--skyd)}td.n a:hover{text-decoration:underline}
+td.d{color:var(--ink);max-width:46ch}td.u{font-size:14px;color:var(--mute)}td.u a{text-decoration:none}td.u a:hover{text-decoration:underline}
+td.l,td.y{white-space:nowrap;font-size:14px;color:var(--mute)}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:1px 7px;border-radius:99px;background:var(--or);color:#10223a;margin-left:6px;vertical-align:1px}
+.tag.g{background:var(--skyl);color:var(--ink)}
+.cat{font-size:13px;color:var(--mute)}
+.empty{padding:28px 0;color:var(--mute)}
+footer{font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+pre,.scroll{overflow-x:auto}html{scroll-padding-top:24px}
+@media(prefers-reduced-motion:reduce){.tiles a{transition:none}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start;max-width:none}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent.replace(/[↑↓]/g,'').trim()||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+<header class="band hero"><div class="in">
+<h1>bankonme: 452 repositories, mapped</h1>
+<p>Every public repository in <a href="https://github.com/bankonme">github.com/bankonme</a>, an archive of early Bitcoin, payments, privacy and secure-OS code collected from 2014 onward. Tiles are repositories; orange tiles are bankonme's own.</p>
+<div class="figs" id="figs"><div><b>452</b><span>repositories</span></div><div><b>23</b><span>original</span></div><div><b>429</b><span>forks</span></div><div><b>59</b><span>forks whose upstream is gone</span></div><div><b>2014–2022</b><span>active years</span></div></div>
+</div></header>
+<section class="band"><div class="in">
+<h2>The stacks</h2>
+<div class="key"><span><s class="o"></s>Original</span><span><s></s>Fork, upstream still on GitHub</span><span><s class="g"></s>Fork, upstream deleted</span><span>Click a category to filter the catalogue below.</span></div>
+<div class="map" id="map"><p class="empty">Loading the repository list…</p></div>
+</div></section>
+<section class="band" id="catalogue" style="padding-top:0"><div class="in">
+<h2>Catalogue</h2>
+<div class="tools">
+<input id="q" type="search" placeholder="Search name, description, upstream or language" aria-label="Search repositories">
+<select id="cat" aria-label="Category"><option value="">All categories</option></select>
+<select id="lang" aria-label="Language"><option value="">All languages</option></select>
+<button id="orig" type="button" aria-pressed="false">Originals only</button>
+<button id="gone" type="button" aria-pressed="false">Upstream deleted</button>
+</div>
+<div id="count"></div>
+<table class="stack"><thead><tr><th data-k="n">Repository</th><th data-k="d">Description</th><th data-k="u">Forked from</th><th data-k="l">Language</th><th data-k="cr" aria-sort="descending">Created</th></tr></thead><tbody id="rows"></tbody></table>
+</div></section>
+<footer class="band"><div class="in">Snapshot of the GitHub API taken 11 December 2026. Categories come from keyword rules, corrected by hand. Site: <a href="http://bankon.me">bankon.me</a></div></footer>
+<div id="tip" role="tooltip"></div>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const GH='https://github.com/';
+let R=[],st={q:'',cat:'',lang:'',orig:false,gone:false,sort:'cr',dir:-1};
+const kind=r=>r.o?'o':(r.u?'':'g');
+const load=async()=>{
+  try{
+    const res=await fetch('repos.json');R=await res.json();
+  }catch(e){$('#map').innerHTML='<p class="empty">The repository list could not be loaded.</p>';return}
+  const cats=[...new Set(R.map(r=>r.c))];
+  $('#map').innerHTML=cats.map(c=>{const rs=R.filter(r=>r.c===c);
+    return `<div class="shelf" data-c="${esc(c)}"><button class="h" type="button" aria-pressed="false">${esc(c)} <i>${rs.length}</i></button><div class="tiles">${rs.map(r=>`<a class="${kind(r)}" href="${GH}bankonme/${encodeURIComponent(r.n)}" data-n="${esc(r.n)}" aria-label="${esc(r.n)}"></a>`).join('')}</div></div>`}).join('');
+  $('#cat').innerHTML+=cats.map(c=>`<option>${esc(c)}</option>`).join('');
+  const langs=[...new Set(R.map(r=>r.l).filter(Boolean))].sort();
+  $('#lang').innerHTML+=langs.map(l=>`<option>${esc(l)}</option>`).join('')+'<option value="—">None listed</option>';
+  try{const s=JSON.parse(localStorage.getItem('bkm-map')||'{}');Object.assign(st,s)}catch(e){}
+  if(location.hash==='#originals')st.orig=true;
+  sync();render();
+};
+const save=()=>{try{const{q,cat,lang,orig,gone,sort,dir}=st;localStorage.setItem('bkm-map',JSON.stringify({q,cat,lang,orig,gone,sort,dir}))}catch(e){}};
+const sync=()=>{$('#q').value=st.q;$('#cat').value=st.cat;$('#lang').value=st.lang;$('#orig').setAttribute('aria-pressed',st.orig);$('#gone').setAttribute('aria-pressed',st.gone);
+  $('#map').classList.toggle('dim',!!st.cat);
+  document.querySelectorAll('.shelf').forEach(s=>{const on=s.dataset.c===st.cat;s.classList.toggle('on',on);s.querySelector('.h').setAttribute('aria-pressed',on)});
+  document.querySelectorAll('th').forEach(t=>{if(t.dataset.k===st.sort)t.setAttribute('aria-sort',st.dir>0?'ascending':'descending');else t.removeAttribute('aria-sort')});};
+const render=()=>{
+  const q=st.q.trim().toLowerCase();
+  let rs=R.filter(r=>(!st.cat||r.c===st.cat)&&(!st.lang||(st.lang==='—'?!r.l:r.l===st.lang))&&(!st.orig||r.o)&&(!st.gone||(!r.o&&!r.u))&&
+    (!q||[r.n,r.d,r.u,r.l,r.c].join(' ').toLowerCase().includes(q)));
+  const k=st.sort;rs=rs.slice().sort((a,b)=>String(a[k]||'').localeCompare(String(b[k]||''),undefined,{sensitivity:'base'})*st.dir||a.n.localeCompare(b.n));
+  $('#count').textContent=`Showing ${rs.length} of ${R.length} repositories`;
+  $('#rows').innerHTML=rs.length?rs.map(r=>`<tr><td class="n"><a href="${GH}bankonme/${encodeURIComponent(r.n)}">${esc(r.n)}</a>${r.o?'<span class="tag">original</span>':''}<div class="cat">${esc(r.c)}</div></td><td class="d">${esc(r.d)||'—'}</td><td class="u">${r.u?`<a href="${GH}${esc(r.u)}">${esc(r.u)}</a>`:(r.o?'—':'<span class="tag g">deleted upstream</span>')}</td><td class="l">${esc(r.l)||'—'}</td><td class="y">${esc(r.cr)}</td></tr>`).join(''):'<tr><td colspan="5" class="empty">No repositories match. Clear the search or filters.</td></tr>';
+  save();
+};
+const set=p=>{Object.assign(st,p);sync();render()};
+$('#q').addEventListener('input',e=>set({q:e.target.value}));
+$('#cat').addEventListener('change',e=>set({cat:e.target.value}));
+$('#lang').addEventListener('change',e=>set({lang:e.target.value}));
+$('#orig').addEventListener('click',()=>set({orig:!st.orig,gone:false}));
+$('#gone').addEventListener('click',()=>set({gone:!st.gone,orig:false}));
+document.querySelector('thead').addEventListener('click',e=>{const t=e.target.closest('th');if(!t)return;const k=t.dataset.k;set(st.sort===k?{dir:-st.dir}:{sort:k,dir:k==='cr'?-1:1})});
+$('#map').addEventListener('click',e=>{const h=e.target.closest('button.h');if(!h)return;const c=h.parentElement.dataset.c;set({cat:st.cat===c?'':c});
+  if(st.cat)$('#catalogue').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
+const tip=$('#tip');
+const show=(a,x,y)=>{const r=R.find(r=>r.n===a.dataset.n);if(!r)return;tip.innerHTML=`<b>${esc(r.n)}</b>${esc(r.d)||'No description'}${r.u?`<br>Forked from ${esc(r.u)}`:''}`;tip.style.display='block';
+  const w=tip.offsetWidth,h=tip.offsetHeight;tip.style.left=Math.min(x+14,innerWidth-w-8)+'px';tip.style.top=(y+h+20>innerHeight?y-h-14:y+16)+'px'};
+$('#map').addEventListener('mouseover',e=>{const a=e.target.closest('.tiles a');if(a)show(a,e.clientX,e.clientY)});
+$('#map').addEventListener('mousemove',e=>{const a=e.target.closest('.tiles a');if(a)show(a,e.clientX,e.clientY);else tip.style.display='none'});
+$('#map').addEventListener('mouseleave',()=>tip.style.display='none');
+$('#map').addEventListener('focusin',e=>{const a=e.target.closest('.tiles a');if(a){const b=a.getBoundingClientRect();show(a,b.left,b.bottom)}});
+$('#map').addEventListener('focusout',()=>tip.style.display='none');
+load();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,451 @@
+bitcoinz		0
+BitcoinArmory	etotheipi/BitcoinArmory	1
+bitcoin	bitcoin/bitcoin	0
+bfgminer	luke-jr/bfgminer	0
+linux	torvalds/linux	0
+LUKS		0
+cgminer	Max-Coin/cgminer	0
+BitPenny-Client	ForceMajeure/BitPenny-Client	0
+p2pool	p2pool/p2pool	0
+stratum-mining	slush0/stratum-mining	0
+Tomb	dyne/tomb	0
+sx	Bobalot/sx	0
+coinbase-php		0
+stripe-php	stripe/stripe-php	0
+bitaddress.org	pointbiz/bitaddress.org	1
+super-stripe		0
+blockchain.info	dsias/blockchain.info	0
+receive_payment_php_demo	blockchain/receive-payments-demos	0
+bitcoin-wp-e-commerce	mikegogulski/bitcoin-wp-e-commerce	0
+php-client	bitpay/php-bitpay-client	0
+PHP-btce-api	tf-redfree/PHP-btce-api	0
+bitcoin-php	dryphp/bitcoin.php	0
+masterchain-world	masterchain/masterchain-world	0
+nodejs-client		0
+oscommerce-plugin	bitpay/oscommerce-plugin	0
+zencart-plugin	bitpay/zencart-plugin	0
+ecwid-plugin	bitpay/ecwid-plugin	0
+wordpress-ecommerce-plugin	bitpay/wordpress-ecommerce-plugin	0
+opencart-plugin	bitpay/opencart-plugin	0
+sgminer	sgminer-dev/sgminer	0
+darkcoin-cpuminer-1.3-avx-aes	elmad/darkcoin-cpuminer-1.3-avx-aes	0
+cpuminer		0
+bitmask_client	leapcode/bitmask_client	0
+RedPhone		0
+securedrop	freedomofpress/securedrop	0
+dogecoin	dogecoin/dogecoin	0
+p2pool-scanner	litecoin-project/p2pool-scanner	0
+potcoin		0
+darkcoin	dx11/darkcoin	0
+instantbuy-quickstart-php	googlearchive/instantbuy-quickstart-php	0
+walletobjects-quickstart-php	mabouza/walletobjects-quickstart-php	0
+instantbuy-sample-php	googlearchive/instantbuy-sample-php	0
+digitalgoods-sample-php	googlearchive/digitalgoods-sample-php	0
+walletobjects-utils	google-wallet/walletobjects-utils	0
+bitcoin-price-ticker	sebaslogen/bitcoin-price-ticker	0
+masterchest-wallet	mastercoin-MSC/masterchest-wallet	0
+cold-storage		3
+pycoin	richardkiss/pycoin	0
+bitcoin-tool	matja/bitcoin-tool	0
+digitalcoin	prodigeni/digitalcoin	0
+Securecoin	securecoin/Securecoin	0
+terracoin	human88/terracoin	0
+devcoin	devcoin/core	0
+gldcoin	goldcoin/goldcoin-0.7.5	0
+Latium	LatiumCoin/Latium	0
+EasyBitcoin-PHP	aceat64/EasyBitcoin-PHP	0
+Bitcoin-phpMiner	codler/Bitcoin-phpMiner	0
+jsMiner	jwhitehorn/jsMiner	0
+razrbit-sdk-javascript		0
+razrbit-sdk-ios	thunderrabbit/razrbit-sdk-ios	0
+razrbit-sdk-android		0
+razrbit-sdk-ruby		0
+razrbit-sdk-php		0
+gocoin-php	laudarch/gocoin-php	0
+gocoin-js	aimeedonahue/gocoin-js	0
+gocoin-js-extended		0
+styles-bootstrap		0
+gocoin-python		0
+offsite_payments	activemerchant/offsite_payments	0
+gocoin-js-example		0
+gocoin-oscommerce		0
+gocoin-zencart		0
+gocoin-.net	shahdat45ict/gocoin-.net	0
+heroku-buildpack-ruby	heroku/heroku-buildpack-ruby	0
+angular-qrcode	monospaced/angular-qrcode	0
+gocoin-woocommerce	TransHash/gocoin-woocommerce	0
+kryptoradio	koodilehto/kryptoradio	0
+gitian-builder	dashpay/gitian-builder	0
+darkcoin-abe	jchandler/darkcoin-abe	0
+darkcoin-stratum	dashpay/dash-stratum	0
+darkcoin.io	darkcoin/darkcoin.io	0
+CrowdFunding	jcketz/CrowdFunding	0
+Whonix	ikipro/aos	0
+Minerd	MiniblockchainProject/Minerd	0
+p2pool-drk	dashpay/p2pool-dash	0
+My-Wallet-Android		0
+bitcoin-wallet	bitcoin-wallet/bitcoin-wallet	0
+breadwallet	fabianfabian/zincwallet	0
+wallet	mycelium-com/wallet-android	0
+WalletCordova	greenaddress/WalletCordova	0
+multibit	Multibit-Legacy/multibit	0
+electrum	spesmilo/electrum	0
+webwallet	adballar/webwallet	0
+trezord	trezor-graveyard/trezord	0
+bitcointrezor.com		0
+trezor.js	trezor/trezor.js	0
+trezor-qrenc	trezor-graveyard/trezor-qrenc	0
+webwallet-data	cyberaa/webwallet-data	0
+BTCReceive	ksedgwic/BTCReceive	0
+python-mnemonic	trezor/python-mnemonic	0
+bitcoinjs-lib	bitcoinjs/bitcoinjs-lib	0
+trezor-emu	trezor-graveyard/trezor-emu	0
+trezor-android	trezor/trezor-android	0
+cpp-netlib	trezor-graveyard/cpp-netlib	0
+trezor-crypto	trezor/trezor-crypto	0
+trezor-common	trezor/trezor-common	0
+mytrezor-android		0
+cython-hidapi	trezor/cython-hidapi	0
+firebreath	trezor-graveyard/firebreath	0
+rng-test	trezor/rng-test	0
+BFGMobileAdapter	jedimstr/BFGMobileAdapter	0
+bip39	coinkite/bip39	0
+coinkite-real-time-invoice	petertodd/coinkite-real-time-invoice	0
+paper_otp	coinkite/paper_otp	0
+coinkite-php	EvanEverest/coinkite-php	0
+coinkite-python		0
+coinkite-javascript	martindale/coinkite-javascript	0
+coinkite-bitcoin-atm	andrewtian/coinkite-bitcoin-atm	0
+coinkite-angular		0
+thermal_daemon	intel/thermal_daemon	0
+p2pool-node-status	aatje92/p2pool-node-status	0
+stratum-mining-proxy	bandroidx/stratum-mining-proxy	0
+P2PoolExtendedFrontEnd	hardcpp/P2PoolExtendedFrontEnd	0
+MultiMiner	nwoolls/MultiMiner	0
+cgminer-3.7.2-kalroth	Kalroth/cgminer-3.7.2-kalroth	0
+xgminer-osx	nwoolls/xgminer-osx	0
+bitcoin-prices	frewsxcv/bitcoin-prices	0
+WalletScript	taieanh/WalletScript	0
+bitcoin-webskin	chrisfranko/bitcoin-webskin	0
+diaspora	diaspora/diaspora	0
+backbone	jashkenas/backbone	0
+api-v1-client-php	gatomalo/api-v1-client-php	0
+My-Wallet	blockchain/unused-My-Wallet	0
+api-v1-client-python	dfkthf125/api-v1-client-python	0
+Blockchain-Known-Pools	blockchain/Blockchain-Known-Pools	0
+Sharedcoin		0
+My-Wallet-Chrome-Extension	blockchain/My-Wallet-Chrome-Extension	0
+Android-Wallet-2-App	jisqyv/Android-Wallet-2-App	0
+My-Wallet-iPhone	blockchain/unused-My-Wallet-iPhone	0
+My-Wallet-Firefox-Extension	BantouFinance/My-Wallet-Firefox-Extension	0
+My-Wallet-OSX	wizsec/My-Wallet-OSX	0
+electrum-server	spesmilo/electrum-server	0
+bitcoin-lib-php	Bit-Wasp/bitcoin-lib-php	0
+pyminer	jgarzik/pyminer	0
+poclbm	m0mchil/poclbm	0
+neo-gpuminer	vehre/neo-gpuminer	0
+NeoScrypt	ghostlander/NeoScrypt	0
+ccminer	cbuchner1/ccminer	0
+unindexed		0
+node-open-mining-portal	dashpay/node-open-mining-portal	0
+keyhunter	dashpay/keyhunter	0
+darkcoin-sgminer	dashpay/darkcoin-sgminer	0
+darkcoin-binaries	dashpay/dash-binaries	0
+cryptonote	cryptonotefoundation/cryptonote	0
+boost	boostorg/boost	0
+coinpunk		0
+sph-sgminer_x11mod	lasybear/sph-sgminer_x11mod	0
+CudaMiner	cbuchner1/CudaMiner	0
+btcwire	btcsuite/btcwire	0
+btcd	btcsuite/btcd	0
+test-scripts	TheBlueMatt/test-scripts	0
+MA-DebianLiveConf	MiWCryptoCurrencyMinerAgent/MA-DebianLiveConf	0
+.github.io		0
+jquery.shapeshift	AshesOfOwls/jquery.shapeshift	0
+wlox	wlox/wlox	0
+Shifty	Mrkebubun/Shifty	0
+blockchain-api	biteasy/blockchain-api	0
+blockchain-resolver		1
+wns-api-server		0
+wns-resolver		0
+namecoin	namecoin/namecoin-legacy	0
+Convergence	namecoin/Convergence	0
+wiki	namecoin/wiki	0
+DyName	JeremyRand/DyName	0
+nmcontrol	namecoin/nmcontrol	0
+cannabiscoin420	cannabiscoindev/cannabiscoin420	0
+paper-wallet	cannabiscoindev/paper-wallet	0
+wallet-ratings	OpenBitcoinPrivacyProject/wallet-ratings	0
+unix-history-repo	dspinellis/unix-history-repo	0
+tuf	theupdateframework/python-tuf	0
+opentxs	lclc/opentxs	0
+Moneychanger	Open-Transactions/Moneychanger	0
+zuluCrypt	mhogomchungu/zuluCrypt	0
+gui2py	reingart/gui2py	0
+pyjs	pyjs/original-pyjs	0
+sexcoin	sexcoin-project/sexcoin	0
+gocoin	piotrnar/gocoin	0
+GoCoin-1	CCI-Richard/GoCoin	0
+gocoin-opencart		0
+gocoinbase	zachlatta/gocoinbase	0
+Feathercoin	FeatherCoin/Feathercoin	0
+feathercoin-wallet	hank/feathercoin-wallet	0
+Payment-Gateway	cryptoapi/Payment-Gateway	0
+Bitcoin-Gateway-Paid-Memberships-Pro	cryptoapi/Bitcoin-Gateway-Paid-Memberships-Pro	0
+Bitcoin-Wordpress-Plugin	cryptoapi/Bitcoin-Wordpress-Plugin	0
+Bitcoin-Payments-WP-eCommerce	cryptoapi/Bitcoin-Payments-WP-eCommerce	0
+Give	impress-org/givewp	0
+paid-memberships-pro	cryptoapi/paid-memberships-pro	0
+bbPress-Premium-Membership-Bitcoins	cryptoapi/bbPress-Premium-Membership-Bitcoins	0
+litecoin-wallet	hank/litecoin-wallet	0
+litecoin.org	litecoin-project/old-litecoin-org	0
+coinwidget.com	scottycc/coinwidget.com	0
+Worldcoin	Worldcoin-Project/Worldcoin	0
+DashcoinWalletGUI	pwstegman/DashcoinWalletGUI	0
+BitExchange	SterL/BitExchange	0
+dsh.democats.org		0
+dashcoin.github.io	dashcoin/dashcoin.github.io	0
+Speedcoin	spdcoin/Speedcoin	0
+compiz		0
+gnome-shell-extensions	gcampax/gnome-shell-extensions	0
+cryptonote-generator	forknote/cryptonote-generator	0
+cryptonote-universal-pool	fancoder/cryptonote-universal-pool	0
+vericoin	vericoin/vericoin-oldrepo	0
+codesamples-php	abhishekwebkul/codesamples-php	0
+tutanota	tutao/tutanota	0
+cryptocat	glamrock/cryptocat	0
+razor-qt	Razor-qt/razor-qt	0
+firephp-core	firephp/firephp-core	0
+git	git/git	0
+MUE-Src	Roverok/MUE-Src	0
+bitcore	bitpay/bitcore	0
+insight	bitpay/insight	0
+insight-api	bitpay/insight-api	0
+copay	bitpay/wallet	0
+bitcore-wallet-utils	matiaspando/bitcore-wallet-utils	0
+bitcore-wallet-service	bitpay/bitcore-wallet-service	0
+bitcore-wallet-client	bitpay/bitcore-wallet-client	0
+bitcore-payment-protocol	bitpay/bitcore-payment-protocol	0
+angular-bitcore-wallet-client	bitpay/angular-bitcore-wallet-client	0
+bitcore-build	bitpay/bitcore-build	0
+docs	timthelion/docs	0
+monetaryunit-wallet	monetaproject/monetaryunit-wallet	0
+monetaryunitj	HashEngineering/quarkcoinj	0
+dust-cleaner		0
+coinomi-android	FuzzyBearBTC/coinomi-android	0
+darkwallet		0
+aptly	aptly-dev/aptly	0
+CHIP-SDK		0
+freecoin	Commonfare-net/macao-social-wallet	0
+php-svn-helpers	phpsource/php-svn-helpers	0
+github	github-tools/github	0
+PHit	bjori/PHit	0
+live-magic		0
+debian-live-with-luks	F-Hauri/debian-live-with-luks	0
+debian-live-buildscripts	bauritcs/debian-live-buildscripts	0
+CustomDebian		0
+livemixmaker	razee/livemixmaker	0
+cust-live-deb	xuanngo2001/cust-live-deb	0
+torouter-live		0
+BitSafe	rb1205/BitSafe	0
+aplud		0
+livecd-editor	dpc/livecd-editor	0
+btcLiveTools	bitmagi/btcLiveTools	0
+niix-linux		0
+electrum-live-cd-amd64	josephbisch/electrum-live-cd-amd64	0
+tails-greeter		0
+hacker-laptop	david415/hacker-laptop	0
+privcoin		0
+live-installer-1		0
+raspbian-live-build		0
+openssh-wrapper		0
+openssh		0
+visiprint		0
+Bitcoin-JavaScript-Miner	progranism/Bitcoin-JavaScript-Miner	0
+bitcoin-multisig	OutCast3k/bitcoin-multisig	0
+bitcoinjs-gui	E6750/bitcoinjs-gui	0
+bitcoinjs-server	booo/node-bitcoin-p2p	0
+bitcore-mnemonic	bitpay/bitcore-mnemonic	0
+chainlib	bitpay/chainlib	0
+bitcore.io	bitpay/bitcore.io	0
+bitcore-ecies	bitpay/bitcore-ecies	0
+bitcore-p2p	bitpay/bitcore-p2p	0
+bitcore-message	bitpay/bitcore-message	0
+bitcore-channel	bitpay/bitcore-channel	0
+bitcoind.js	bitpay/bitcoind.js	0
+bitcoind-rpc	bitpay/bitcoind-rpc	0
+bitpay-c-keyutils		0
+bitpay-python	bitpay/bitpay-python	0
+bitcore-wallet	bitpay/bitcore-wallet	0
+node-bitpay-client	bitpay/node-bitpay-client	0
+phactor	phpsource/phactor	0
+bitcore-playground	bitpay/bitcore-playground	0
+bitauth	bitpay/bitauth	0
+bitcore-stealth	bitpay/bitcore-stealth	0
+foxtrot	bitpay/foxtrot	0
+ionic	ionic-team/ionic-framework	0
+cjdns		0
+multipaper		0
+cosign-old		0
+wally	bitpay/wally	0
+coretools	bitpay/coretools	0
+docs-1	hyperboria/docs	0
+python-cjdns	hyperboria/python-cjdns	0
+node-Tor	Ayms/node-Tor	0
+Tor2web	tor2web/Tor2web	0
+tor-relay-bootstrap	coldhakca/tor-relay-bootstrap	0
+PHP-Tor-Proxy	phpsource/PHP-Tor-Proxy	0
+tor-hidden-service-setup	whackashoe/tor-hidden-service-setup	0
+node-torrent	fent/node-torrent	0
+iOS-OnionBrowser	OnionBrowser/OnionBrowser	0
+TorStatus	eXcomm/TorStatus	0
+fireftp	mimecuvalo/fireftp	0
+firessh	mimecuvalo/firessh	0
+chrome-connect	taalmahret/chrome-connect	0
+node-pgp-search	xdamman/node-pgp-search	0
+gnu-social	foocorp/gnu-social	0
+secure-chat		0
+Websocket-Server	eXcomm/Websocket-Server	0
+subrosa-server	subrosa-io/subrosa-server	0
+subrosa-client	subrosa-io/subrosa-client	0
+jitsi	pld-linux/jitsi	0
+password-manager	clipperz/password-manager	0
+javascript-crypto-library	clipperz/javascript-crypto-library	0
+gnucash	Gnucash/gnucash	0
+coinjoin.js	darkwallet/coinjoin.js	0
+stealth.js	darkwallet/stealth.js	0
+OpenBazaar		0
+OpenBazaar-Server	OpenBazaar/OpenBazaar-Server	0
+OpenBazaar-Client	OpenBazaar/OpenBazaar-Client	0
+OpenBazaar-Design	vaivoda/OpenBazaar-Design	0
+OpenBazaar-Installer	OpenBazaar/OpenBazaar-Installer	0
+openbazaar-connector	EuropecoinEUORG/openbazaar-connector	0
+Cryptocurrency	AlgorithmsMeetup/Cryptocurrency	0
+bitmonero	monero-project/monero	0
+urs	meling/urs	0
+MaruCoin	MaruCoinOfficial/MaruCoin	0
+Autotip	priestc/Autotip	0
+OSC	OCoin/OSC	0
+FlyptoX	FlipSideHR/FlyptoX	0
+LibertyCoin	CryptoRepairCrew/LibertyCoin	1
+OfflineWallet	visvirial/OfflineWallet	0
+coinbase-trader	martindale/coinbase-trader	0
+coinbase-node	coinbase/coinbase-node	0
+cjdns-openwrt	xakep666/cjdns-openwrt	0
+rippled	XRPLF/rippled	0
+rippled-peers-webapp	ripple/rippled-peers-webapp	0
+ripple-client-desktop	ripple/ripple-client-desktop	0
+ripple-address-codec	ripple/ripple-address-codec	0
+ripple-dev-portal	XRPLF/xrpl-dev-portal	0
+ripple-lib	XRPLF/xrpl.js	0
+rippled-peers-api		0
+rippled-network-crawler	ripple/rippled-network-crawler	0
+rippled-historical-database	ripple/rippled-historical-database	0
+validator-registry-webapp	ripple/validator-registry-webapp	0
+ripple-rest	ripple/ripple-rest	0
+ripple-vault-client	ripple/ripple-vault-client	0
+ripple-blobvault	ripple/ripple-blobvault	0
+ripple-lib-extensions	ripple/ripple-lib-extensions	0
+bookshelf-encrypted-fields	ripple/bookshelf-encrypted-fields	0
+ripple-cli	ripple-unmaintained/ripple-cli	0
+ripple-wallet	ripple-unmaintained/ripple-wallet	0
+ripple-rest-client	ripple-unmaintained/ripple-rest-client	0
+validation-tracker	ripple-unmaintained/validation-tracker	0
+ripple-authd	DavidAJohnston/ripple-authd	0
+passport-ripple	ripple/passport-ripple	0
+bower-ripple-vault-client	ripple-unmaintained/bower-ripple-vault-client	0
+ripplecharts	ripple-unmaintained/ripplecharts	0
+rippled-apt	ripple-unmaintained/rippled-apt	0
+ripple-demurrage-tool	ripple/ripple-demurrage-tool	0
+ripple-domain-verifier	ripple/ripple-domain-verifier	0
+ripplecharts-frontend	ripple/ripplecharts-frontend	0
+javascript-style-guide	ripple/javascript-style-guide	0
+ripple-chart	ripple-unmaintained/ripple-chart	0
+ripple-graph	ripple-unmaintained/ripple-graph	0
+rippled-dashboard	ripple-unmaintained/rippled-dashboard	0
+ripple-git-bot	ripple-unmaintained/ripple-git-bot	0
+ripple-client-ios	ripple-unmaintained/ripple-client-ios	0
+Downloads	ripple/Downloads	0
+market-maker	ripple-unmaintained/market-maker	0
+CCSS	CryptoConsortium/CCSS	0
+OpenExchange	sb-/OpenExchange	0
+Stealth	Stealth-R-D-LLC/Stealth	0
+openclerk	soundasleep/openclerk	0
+faucet	phpsource/faucet	0
+maxcoin	Max-Coin/maxcoin	0
+bitcointools	mgiuca/bitcointools	0
+rippled-ansible-role	ripple-unmaintained/rippled-ansible-role	0
+talkcoin-wallet	talkcoin/talkcoin-wallet	0
+duckduckcoin	duckduckcoin/duckduckcoin	0
+pbi	pcbsd/pbi	0
+cryptonotewallet	cryptonotefoundation/cryptonotewallet	0
+usbkill	hephaest0s/usbkill	0
+hack.chat	eXcomm/hack.chat	0
+jade-server		0
+gpg4usb	gpg4usb/gpg4usb	0
+privacytools.io	privacytools/privacytools.io	0
+dnscrypt-proxy		0
+Potcoin-1	eljoncurry2/Potcoin	0
+CoiniumServ	bonesoul/CoiniumServ	0
+php-mpos	MPOS/php-mpos	0
+phpminer	prdatur/phpminer	0
+peatio		0
+intersango	dooglus/intersango	0
+coinffeine	edrevo/coinffeine	0
+BitWasp	Bit-Wasp/BitWasp	0
+libzerocoin	Zerocoin/libzerocoin	0
+zerocash	marmolejo/zerocash	0
+bitlisten	javascriptit/bitlisten	0
+node-bitcoincharts	javascriptit/node-bitcoincharts	0
+buttercoin	buttercoin/buttercoin	0
+python-keepkey		0
+udev-rules	keepkey/udev-rules	0
+meshbox	SeattleMeshnet/meshbox	0
+selfstarter	apigy/selfstarter	0
+www.freedomsponsors.org	freedomsponsors/www.freedomsponsors.org	0
+shapeshift-lens	Roverok/shapeshift-lens	0
+i2p.i2p	i2p/i2p.i2p	0
+openface	eXcomm/openface	0
+namecoin-core	namecoin/namecoin-core	0
+onionshare	onionshare/onionshare	0
+blockchain-id	stacks-network/stacks	0
+reading-list	stacks-archive/reading-list	1
+ShapeShift-Skeleton	Shapeshift-Public/ShapeShift-Skeleton	0
+letsencrypt		0
+openpgpjs		0
+bitcoinbook	bitcoinbook/bitcoinbook	0
+zcash	zcash/zcash	0
+Broth	eXcomm/Broth	0
+bitid		0
+btcquote	kraugar/btcquote	0
+electrum-dash		0
+cannabiscoin-inactive	cannabiscoindev/cannabiscoin-inactive	0
+OpenCL-Headers		0
+p2pool.org		0
+openssl		0
+cpuminer-multi		0
+cryptocap-api		1
+bitsquare		0
+Bitcoin-Address-Utility		0
+CoinCap.io		0
+monero-wallet-generator	moneromooo-monero/monero-wallet-generator	1
+crowdsourcing		0
+mist	cryptocurrent/mist	0
+jansson	akheron/jansson	0
+service-my-wallet-v3	blockchain/service-my-wallet-v3	0
+real-time-stocks	pubnub/real-time-stocks	0
+usbarmory	usbarmory/usbarmory	0
+My-Wallet-V3-Frontend	blockchain/My-Wallet-V3-Frontend	1
+unetbootin	unetbootin/unetbootin	0
+bitcoin-abc		0
+zenity	GNOME/zenity	0
+FreeWallet	jdogresorg/freewallet-mobile	1
+motion		0
+monero-gui		0
+zfs		0
+lnwallet-atom		0
+gradle	gradle/gradle	0
+linuxdeploy		0
+yagna		0
+zksync		0
+quorum	Consensys-inc-archive/quorum	0

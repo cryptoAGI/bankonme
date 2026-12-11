@@ -1,0 +1,71 @@
+import json,csv,re,sys
+d=json.load(open(sys.argv[1]+'/data/github-api-repos.json'))
+par={}
+for l in open(sys.argv[1]+'/data/fork-parents.tsv'):
+    n,p,s=l.rstrip('\n').split('\t'); par[n]=p
+CATS=[
+("Ripple / XRP Ledger",r"ripple|xrp|blobvault|validator|market-maker"),
+("Trezor / KeepKey / Hardware Wallets",r"trezor|keepkey|udev-rules|cython-hidapi|usbarmory|webwallet"),
+("Blockchain.info / My-Wallet",r"my-wallet|blockchain\.info|receive_payment|service-my-wallet|sharedcoin|api-v1-client"),
+("Bitcore / Copay / Insight (BitPay stack)",r"bitcore|copay|insight|bitauth|coretools|chainlib|bitcoind\.js|bitcoind-rpc|multipaper"),
+("BitPay, GoCoin, Coinbase, Coinkite & Payment APIs",r"bitpay|gocoin|coinbase|coinkite|razrbit|stripe|cryptocap|biteasy|coincap|nodejs-client|php-client|zencart|oscommerce|opencart|ecwid|offsite_payments|walletobjects|instantbuy|digitalgoods|shapeshift|shifty|styles-bootstrap|wns-|blockchain-api|codesamples"),
+("WordPress / eCommerce Bitcoin Plugins",r"wordpress|wp-|paid-memberships|bbpress|give$|payment-gateway|super-stripe|crowdfunding|selfstarter|freedomsponsors|crowdsourcing|walletscript"),
+("Mining: Miners, Pools & Stratum",r"miner|mining|pool|stratum|cgminer|bfg|sgminer|poclbm|p2pool|mpos|neoscrypt|xgminer|dust-cleaner|minerd|blockchain-known"),
+("Live Linux / Secure OS Builds",r"live|debian|deb$|broth|luks|tails|whonix|unetbootin|bitsafe|hacker-laptop|privcoin|aplud|niix|torouter|raspbian|linuxdeploy|zulucrypt|tomb|usbkill|compiz|razor|gnome|zenity|thermal|zfs|linux$|unix-history|pbi"),
+("Privacy, Tor, Anonymity & Encrypted Comms",r"(^|[-._])tor([-._2]|$)|torstatus|onion|i2p|cjdns|meshbox|hyperboria|docs-1|cryptocat|subrosa|secure-chat|redphone|jitsi|tutanota|securedrop|bitmask|privacytools|dnscrypt|convergence|hack\.chat|unindexed|gpg|pgp|openssh|openssl|letsencrypt|password-manager|paper_otp|rng-test|tuf|visiprint|foxtrot|urs$|javascript-crypto"),
+("Exchanges & Marketplaces",r"exchange|peatio|wlox|buttercoin|intersango|bitsquare|coinffeine|flyptox|openbazaar|bitwasp|btce|bitexchange|yagna"),
+("Namecoin & Blockchain DNS / Identity",r"namecoin|nmcontrol|dyname|wiki$|blockchain-id|blockchain-resolver|bitid"),
+("Bitcoin Wallets",r"wallet|electrum|multibit|armory|breadwallet|coinpunk|btcreceive|darkwallet|bitaddress|paper|cold-storage|keyhunter|wally"),
+("Bitcoin Core, Libraries & Tools",r"bitcoin|btc|bip39|mnemonic|pycoin|sx$|gitian|test-scripts|bitlisten|kryptoradio|coinjoin|cosign|phactor|reading-list|ccss|wallet-ratings"),
+("Altcoins, Privacy Coins & Other Chains",r"coin|monero|bitmonero|cryptonote|zcash|zerocash|zerocoin|darkcoin|dash|stealth|maxcoin|worldcoin|vericoin|sexcoin|dogecoin|feathercoin|terracoin|speedcoin|osc$|latium|mue-src|monetaryunit|cryptocurrency$|faucet|electrum-dash|bitcoin-abc|zksync|quorum|mist|lnwallet"),
+]
+OV={"cold-storage":"Bitcoin Wallets","cryptonote-generator":"Altcoins, Privacy Coins & Other Chains","monero-wallet-generator":"Altcoins, Privacy Coins & Other Chains",
+"git":"General Dev Tools & Frameworks","gui2py":"General Dev Tools & Frameworks","motion":"General Dev Tools & Frameworks","node-torrent":"General Dev Tools & Frameworks",
+"PHit":"General Dev Tools & Frameworks","php-svn-helpers":"General Dev Tools & Frameworks","openbazaar-connector":"Exchanges & Marketplaces","kryptoradio":"Bitcoin Core, Libraries & Tools",
+"phactor":"Bitcoin Core, Libraries & Tools","real-time-stocks":"General Dev Tools & Frameworks","Websocket-Server":"General Dev Tools & Frameworks","aptly":"Live Linux / Secure OS Builds",
+"CoiniumServ":"Mining: Miners, Pools & Stratum","coinjoin.js":"Bitcoin Core, Libraries & Tools","coinpunk":"Bitcoin Wallets","coinomi-android":"Bitcoin Wallets",
+"pycoin":"Bitcoin Core, Libraries & Tools","node-bitcoincharts":"Bitcoin Core, Libraries & Tools","EasyBitcoin-PHP":"Bitcoin Core, Libraries & Tools","coinwidget.com":"Bitcoin Core, Libraries & Tools",
+"masterchain-world":"Bitcoin Wallets","Moneychanger":"Bitcoin Wallets","opentxs":"Bitcoin Core, Libraries & Tools","openclerk":"Bitcoin Core, Libraries & Tools","Autotip":"Bitcoin Core, Libraries & Tools",
+"BitPenny-Client":"Mining: Miners, Pools & Stratum","stealth.js":"Bitcoin Core, Libraries & Tools","lnwallet-atom":"Bitcoin Wallets",".github.io":"bankonme Home"}
+def cat(n,desc):
+    if n in OV: return OV[n]
+    s=n.lower()
+    for c,rx in CATS:
+        if re.search(rx,s): return c
+    for c,rx in CATS:
+        if c!='Privacy, Tor, Anonymity & Encrypted Comms' and re.search(rx,(desc or '').lower()): return c
+    return "General Dev Tools & Frameworks"
+rows=[]
+for r in d:
+    rows.append(dict(name=r['name'],category=cat(r['name'],r['description']),description=(r['description'] or '').strip().replace('|','\\|').replace('\n',' '),
+      url=r['html_url'],fork='fork' if r['fork'] else 'original',upstream=par.get(r['name'],''),language=r['language'] or '',
+      created=r['created_at'][:10],pushed=r['pushed_at'][:10],stars=r['stargazers_count']))
+order=["bankonme Home"]+[c for c,_ in CATS]+["General Dev Tools & Frameworks"]
+rows.sort(key=lambda x:(order.index(x['category']),x['name'].lower()))
+with open(sys.argv[1]+'/bankonme-repomap.csv','w',newline='') as f:
+    w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
+o=[]
+o.append("# bankonme — Complete Repository Map\n")
+o.append("> *bankon.me — privacy, integrity and security for your personal banking information*  \n> Org: https://github.com/bankonme · Site: http://bankon.me · Created 2014-04-15\n")
+orig=[x for x in rows if x['fork']=='original']
+o.append(f"**{len(rows)} public repositories** — {len(orig)} originals/detached, {len(rows)-len(orig)} forks. Activity window: 2014-04-15 (first fork) → 2022-09-04 (last fork); frozen since. Snapshot taken 2026-12-11.\n")
+o.append("## Index\n")
+o.append("| Category | Repos |\n|---|---:|")
+for c in order:
+    k=sum(1 for x in rows if x['category']==c)
+    if k: o.append(f"| [{c}](#{re.sub(r'[^a-z0-9 -]','',c.lower()).replace(' ','-')}) | {k} |")
+o.append("\n## Original / detached repositories\n")
+o.append("Not linked to a live upstream: bankonme's own work, or forks whose upstream has since been deleted.\n")
+o.append("| Repository | Description | Language |\n|---|---|---|")
+for x in sorted(orig,key=lambda x:x['name'].lower()):
+    o.append(f"| [{x['name']}]({x['url']}) | {x['description'] or '—'} | {x['language'] or '—'} |")
+for c in order:
+    sub=[x for x in rows if x['category']==c]
+    if not sub: continue
+    o.append(f"\n## {c}\n\n*{len(sub)} repositories*\n")
+    o.append("| Repository | Description | Forked from | Lang | Created |\n|---|---|---|---|---|")
+    for x in sub:
+        up=f"[{x['upstream']}](https://github.com/{x['upstream']})" if x['upstream'] else ('**original**' if x['fork']=='original' else 'fork (upstream gone)')
+        o.append(f"| [{x['name']}]({x['url']}) | {x['description'] or '—'} | {up} | {x['language'] or '—'} | {x['created']} |")
+open(sys.argv[1]+'/REPOMAP.md','w').write('\n'.join(o)+'\n')
+import collections;print(collections.Counter(x['category'] for x in rows).most_common())
