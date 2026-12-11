@@ -6,7 +6,6 @@
 |---|---|
 | **Source organization** | [github.com/bankonme](https://github.com/bankonme) |
 | **Website** | [bankon.me](http://bankon.me) |
-| **Home repository** | [bankonme/.github.io](https://github.com/bankonme/.github.io) |
 | **This map** | [github.com/cryptoAGI/bankonme](https://github.com/cryptoAGI/bankonme) |
 | **Status** | Frozen since 2022-09-04 · snapshot taken 2026-12-11 |
 
@@ -66,7 +65,7 @@ the collection has been frozen since. → [Full explanation](EXPLANATION.md)
 | [WordPress / e-commerce plugins](REPOMAP.md#wordpress--ecommerce-bitcoin-plugins) | 14 |
 | [Blockchain.info / My-Wallet](REPOMAP.md#blockchaininfo--my-wallet) | 13 |
 | [Namecoin & blockchain DNS / identity](REPOMAP.md#namecoin--blockchain-dns--identity) | 8 |
-| [bankonme home](REPOMAP.md#bankonme-home) | 1 |
+| [bankonme home (empty)](REPOMAP.md#bankonme-home) | 1 |
 
 ## Frozen
 

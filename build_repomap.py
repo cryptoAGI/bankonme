@@ -47,7 +47,7 @@ with open(sys.argv[1]+'/bankonme-repomap.csv','w',newline='') as f:
 o=[]
 o.append("# bankonme — Complete Repository Map\n")
 o.append("> *bankon.me — privacy, integrity and security for your personal banking information*\n")
-o.append("**Source:** [github.com/bankonme](https://github.com/bankonme) · **Site:** [bankon.me](http://bankon.me) · **Home repo:** [bankonme/.github.io](https://github.com/bankonme/.github.io)  ")
+o.append("**Source:** [github.com/bankonme](https://github.com/bankonme) · **Site:** [bankon.me](http://bankon.me)  ")
 o.append("**This map:** [cryptoAGI/bankonme](https://github.com/cryptoAGI/bankonme) · [README](README.md) · [Explanation](EXPLANATION.md) · [CSV](bankonme-repomap.csv) · [Browsable site](site/index.html) · [Raw data](data/)\n")
 orig=[x for x in rows if x['fork']=='original']
 gone=[x for x in rows if x['fork']!='original' and not x['upstream']]

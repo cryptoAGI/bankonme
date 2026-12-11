@@ -2,7 +2,7 @@
 
 > *bankon.me — privacy, integrity and security for your personal banking information*
 
-**Source:** [github.com/bankonme](https://github.com/bankonme) · **Site:** [bankon.me](http://bankon.me) · **Home repo:** [bankonme/.github.io](https://github.com/bankonme/.github.io)  
+**Source:** [github.com/bankonme](https://github.com/bankonme) · **Site:** [bankon.me](http://bankon.me)  
 **This map:** [cryptoAGI/bankonme](https://github.com/cryptoAGI/bankonme) · [README](README.md) · [Explanation](EXPLANATION.md) · [CSV](bankonme-repomap.csv) · [Browsable site](site/index.html) · [Raw data](data/)
 
 **452 public repositories**: 23 original, 429 forks, of which 59 have lost their upstream. Created 2014-04-15 (first repo) → 2022-09-04 (last repo); **frozen since**. Snapshot taken 2026-12-11.

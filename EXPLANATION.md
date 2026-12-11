@@ -77,7 +77,7 @@ The GitHub collection is their source library, and the overlap is direct:
 |---|---|
 | 2015-02 | The Blockchain.info wallet family: web, Chrome, Firefox, iPhone, OS X and Android, plus Electrum server |
 | 2015-03 | Mining pools and miners |
-| 2015-04-14 | [.github.io](https://github.com/bankonme/.github.io), the bankonme home page |
+| 2015-04-14 | [.github.io](https://github.com/bankonme/.github.io) created for a bankonme home page; nothing was ever committed to it |
 | 2015-05-11 | Blockchain naming: own [blockchain-resolver](https://github.com/bankonme/blockchain-resolver), [wns-api-server](https://github.com/bankonme/wns-api-server) and [wns-resolver](https://github.com/bankonme/wns-resolver); Namecoin arrived the same month |
 | 2015-06-22 | 27 repos in one day: GoCoin, Coinbase, WordPress and e-commerce Bitcoin gateways |
 | 2015-07-31 | Bitcore, Copay and the Bitcore wallet service: BitPay's multisig stack |
