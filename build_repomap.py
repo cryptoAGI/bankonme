@@ -46,19 +46,32 @@ with open(sys.argv[1]+'/bankonme-repomap.csv','w',newline='') as f:
     w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
 o=[]
 o.append("# bankonme — Complete Repository Map\n")
-o.append("> *bankon.me — privacy, integrity and security for your personal banking information*  \n> Org: https://github.com/bankonme · Site: http://bankon.me · Created 2014-04-15\n")
+o.append("> *bankon.me — privacy, integrity and security for your personal banking information*\n")
+o.append("**Source:** [github.com/bankonme](https://github.com/bankonme) · **Site:** [bankon.me](http://bankon.me) · **Home repo:** [bankonme/.github.io](https://github.com/bankonme/.github.io)  ")
+o.append("**This map:** [cryptoAGI/bankonme](https://github.com/cryptoAGI/bankonme) · [README](README.md) · [Explanation](EXPLANATION.md) · [CSV](bankonme-repomap.csv) · [Browsable site](site/index.html) · [Raw data](data/)\n")
 orig=[x for x in rows if x['fork']=='original']
-o.append(f"**{len(rows)} public repositories** — {len(orig)} originals/detached, {len(rows)-len(orig)} forks. Activity window: 2014-04-15 (first fork) → 2022-09-04 (last fork); frozen since. Snapshot taken 2026-12-11.\n")
+gone=[x for x in rows if x['fork']!='original' and not x['upstream']]
+o.append(f"**{len(rows)} public repositories**: {len(orig)} original, {len(rows)-len(orig)} forks, of which {len(gone)} have lost their upstream. Created 2014-04-15 (first repo) → 2022-09-04 (last repo); **frozen since**. Snapshot taken 2026-12-11.\n")
+o.append("Every repository name links to its bankonme copy; every *Forked from* entry links to the upstream project.\n")
 o.append("## Index\n")
 o.append("| Category | Repos |\n|---|---:|")
 for c in order:
     k=sum(1 for x in rows if x['category']==c)
     if k: o.append(f"| [{c}](#{re.sub(r'[^a-z0-9 -]','',c.lower()).replace(' ','-')}) | {k} |")
-o.append("\n## Original / detached repositories\n")
-o.append("Not linked to a live upstream: bankonme's own work, or forks whose upstream has since been deleted.\n")
+o.append("| [Original repositories](#original-repositories) | %d |" % len(orig))
+o.append("| [Forks that outlived their upstream](#forks-that-outlived-their-upstream) | %d |" % len(gone))
+o.append("\n## Original repositories\n")
+o.append("bankonme's own repositories, not forked from anything.\n")
 o.append("| Repository | Description | Language |\n|---|---|---|")
 for x in sorted(orig,key=lambda x:x['name'].lower()):
     o.append(f"| [{x['name']}]({x['url']}) | {x['description'] or '—'} | {x['language'] or '—'} |")
+o.append("\n[↑ Back to index](#index)\n")
+o.append("\n## Forks that outlived their upstream\n")
+o.append("The project these were forked from is no longer on GitHub, so the bankonme copy may be the last public one.\n")
+o.append("| Repository | Description | Language | Created |\n|---|---|---|---|")
+for x in sorted(gone,key=lambda x:x['name'].lower()):
+    o.append(f"| [{x['name']}]({x['url']}) | {x['description'] or '—'} | {x['language'] or '—'} | {x['created']} |")
+o.append("\n[↑ Back to index](#index)\n")
 for c in order:
     sub=[x for x in rows if x['category']==c]
     if not sub: continue
@@ -67,5 +80,7 @@ for c in order:
     for x in sub:
         up=f"[{x['upstream']}](https://github.com/{x['upstream']})" if x['upstream'] else ('**original**' if x['fork']=='original' else 'fork (upstream gone)')
         o.append(f"| [{x['name']}]({x['url']}) | {x['description'] or '—'} | {up} | {x['language'] or '—'} | {x['created']} |")
+    o.append("\n[↑ Back to index](#index)\n")
+o.append("\n---\n\nMap of [github.com/bankonme](https://github.com/bankonme), kept at [github.com/cryptoAGI/bankonme](https://github.com/cryptoAGI/bankonme). Why the collection exists: [EXPLANATION.md](EXPLANATION.md).")
 open(sys.argv[1]+'/REPOMAP.md','w').write('\n'.join(o)+'\n')
 import collections;print(collections.Counter(x['category'] for x in rows).most_common())

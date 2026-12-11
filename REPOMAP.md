@@ -1,9 +1,13 @@
 # bankonme — Complete Repository Map
 
-> *bankon.me — privacy, integrity and security for your personal banking information*  
-> Org: https://github.com/bankonme · Site: http://bankon.me · Created 2014-04-15
+> *bankon.me — privacy, integrity and security for your personal banking information*
 
-**452 public repositories** — 23 originals/detached, 429 forks. Activity window: 2014-04-15 (first fork) → 2022-09-04 (last fork); frozen since. Snapshot taken 2026-12-11.
+**Source:** [github.com/bankonme](https://github.com/bankonme) · **Site:** [bankon.me](http://bankon.me) · **Home repo:** [bankonme/.github.io](https://github.com/bankonme/.github.io)  
+**This map:** [cryptoAGI/bankonme](https://github.com/cryptoAGI/bankonme) · [README](README.md) · [Explanation](EXPLANATION.md) · [CSV](bankonme-repomap.csv) · [Browsable site](site/index.html) · [Raw data](data/)
+
+**452 public repositories**: 23 original, 429 forks, of which 59 have lost their upstream. Created 2014-04-15 (first repo) → 2022-09-04 (last repo); **frozen since**. Snapshot taken 2026-12-11.
+
+Every repository name links to its bankonme copy; every *Forked from* entry links to the upstream project.
 
 ## Index
 
@@ -25,10 +29,12 @@
 | [Bitcoin Core, Libraries & Tools](#bitcoin-core-libraries--tools) | 39 |
 | [Altcoins, Privacy Coins & Other Chains](#altcoins-privacy-coins--other-chains) | 44 |
 | [General Dev Tools & Frameworks](#general-dev-tools--frameworks) | 34 |
+| [Original repositories](#original-repositories) | 23 |
+| [Forks that outlived their upstream](#forks-that-outlived-their-upstream) | 59 |
 
-## Original / detached repositories
+## Original repositories
 
-Not linked to a live upstream: bankonme's own work, or forks whose upstream has since been deleted.
+bankonme's own repositories, not forked from anything.
 
 | Repository | Description | Language |
 |---|---|---|
@@ -56,6 +62,78 @@ Not linked to a live upstream: bankonme's own work, or forks whose upstream has 
 | [wns-api-server](https://github.com/bankonme/wns-api-server) | Wallet Name Service API Server | Python |
 | [wns-resolver](https://github.com/bankonme/wns-resolver) | Netki Digital Currency Wallet Name Resolver Library | Python |
 
+[↑ Back to index](#index)
+
+
+## Forks that outlived their upstream
+
+The project these were forked from is no longer on GitHub, so the bankonme copy may be the last public one.
+
+| Repository | Description | Language | Created |
+|---|---|---|---|
+| [bitcoin-abc](https://github.com/bankonme/bitcoin-abc) | — | C++ | 2017-08-06 |
+| [Bitcoin-Address-Utility](https://github.com/bankonme/Bitcoin-Address-Utility) | Generates Bitcoin addresses, converts between hex/address and public/private keys. | C# | 2016-05-08 |
+| [bitcointrezor.com](https://github.com/bankonme/bitcointrezor.com) | Static website deployed on bitcointrezor.com | — | 2014-10-18 |
+| [bitid](https://github.com/bankonme/bitid) | Bitcoin Authentication Open Protocol | — | 2016-04-12 |
+| [bitpay-c-keyutils](https://github.com/bankonme/bitpay-c-keyutils) | Provides required cryptographic functions to use the BitPay 2.0 API | C | 2015-08-24 |
+| [bitsquare](https://github.com/bankonme/bitsquare) | The decentralized bitcoin exchange | Java | 2016-05-06 |
+| [cgminer-binaries](https://github.com/bankonme/cgminer-binaries) | cgminer binary downloads for Fedora 18 x86_64, RPi ARM_32, Xubuntu 11.04 x86_64 | — | 2014-07-25 |
+| [CHIP-SDK](https://github.com/bankonme/CHIP-SDK) | — | Ruby | 2015-08-17 |
+| [cjdns](https://github.com/bankonme/cjdns) | non-hierarchical scaling decentralized network | Assembly | 2015-08-24 |
+| [coinbase-php](https://github.com/bankonme/coinbase-php) | PHP wrapper for the Coinbase API | PHP | 2014-04-18 |
+| [CoinCap.io](https://github.com/bankonme/CoinCap.io) | API tools and documentation | JavaScript | 2016-05-08 |
+| [coinkite-angular](https://github.com/bankonme/coinkite-angular) | Demo programs using Coinkite's API via AngularJS magic | JavaScript | 2014-11-18 |
+| [coinkite-python](https://github.com/bankonme/coinkite-python) | Coinkite Bitcoin API for Python (complete library and standalone) | Python | 2014-11-18 |
+| [coinpunk](https://github.com/bankonme/coinpunk) | Open source, self-hosted DIY Bitcoin wallet service | JavaScript | 2015-04-01 |
+| [compiz](https://github.com/bankonme/compiz) | OpenGL window and compositing manager | Shell | 2015-06-22 |
+| [cosign-old](https://github.com/bankonme/cosign-old) | A secure command-line tool for advanced bitcoin transactions | JavaScript | 2015-08-24 |
+| [cpuminer](https://github.com/bankonme/cpuminer) | CPU miner for bitcoin | C | 2014-05-25 |
+| [cpuminer-multi](https://github.com/bankonme/cpuminer-multi) | Multi-algo CPUMiner & Reference Cryptonote Miner (JSON-RPC 2.0) | C | 2016-04-19 |
+| [cryptocap-api](https://github.com/bankonme/cryptocap-api) | Crypto Capital API Documentation and Sample Code | HTML | 2016-04-24 |
+| [CustomDebian](https://github.com/bankonme/CustomDebian) | script to build your custom live Debian | Shell | 2015-08-24 |
+| [darkwallet](https://github.com/bankonme/darkwallet) | Your keys. Your privacy. Your sovereignty. | JavaScript | 2015-08-01 |
+| [dnscrypt-proxy](https://github.com/bankonme/dnscrypt-proxy) | A tool for securing communications between a client and a DNS resolver | C | 2015-09-18 |
+| [electrum-dash](https://github.com/bankonme/electrum-dash) | Electrum DASH | Python | 2016-04-13 |
+| [gocoin-opencart](https://github.com/bankonme/gocoin-opencart) | OpenCart plugin for GoCoin Checkout | PHP | 2015-06-22 |
+| [jade-server](https://github.com/bankonme/jade-server) | a basic file server for jade | JavaScript | 2015-09-16 |
+| [letsencrypt](https://github.com/bankonme/letsencrypt) | This Let's Encrypt repo is an ACME client that can obtain certs and extensibly update server configurations (currently supports Apache on .deb based systems, nginx support coming soon) | Python | 2015-12-06 |
+| [linuxdeploy](https://github.com/bankonme/linuxdeploy) | Install and run GNU/Linux on Android | — | 2021-01-21 |
+| [live-installer-1](https://github.com/bankonme/live-installer-1) | Debian Live Installer | HTML | 2015-08-24 |
+| [live-magic](https://github.com/bankonme/live-magic) | GTK Debian LiveCD creator | Python | 2015-08-24 |
+| [lnwallet-atom](https://github.com/bankonme/lnwallet-atom) | Atom Lightning Wallet for Android | Scala | 2018-09-23 |
+| [LUKS](https://github.com/bankonme/LUKS) | secure disk partition | Shell | 2014-04-15 |
+| [monero-gui](https://github.com/bankonme/monero-gui) | Monero: the secure, private, untraceable cryptocurrency | QML | 2018-01-18 |
+| [motion](https://github.com/bankonme/motion) | Motion, a software motion detector. | C | 2017-11-04 |
+| [multipaper](https://github.com/bankonme/multipaper) | Multi-signature address (P2SH) paper wallet using bitcore | HTML | 2015-08-24 |
+| [My-Wallet-Android](https://github.com/bankonme/My-Wallet-Android) | — | — | 2014-10-18 |
+| [mytrezor-android](https://github.com/bankonme/mytrezor-android) | TREZOR Wallet for Android | — | 2014-10-18 |
+| [niix-linux](https://github.com/bankonme/niix-linux) | build a  Debian based Live images | Python | 2015-08-24 |
+| [nodejs-client](https://github.com/bankonme/nodejs-client) | Nodejs library for integrating with the Bitpay.com API | JavaScript | 2014-05-13 |
+| [OpenBazaar](https://github.com/bankonme/OpenBazaar) | A decentralized marketplace | Python | 2015-08-24 |
+| [OpenCL-Headers](https://github.com/bankonme/OpenCL-Headers) | Khronos OpenCL-Headers | C | 2016-04-14 |
+| [openpgpjs](https://github.com/bankonme/openpgpjs) | OpenPGP implementation for JavaScript | JavaScript | 2015-12-10 |
+| [openssh](https://github.com/bankonme/openssh) | OpenSSH free Secure Shell (SSH) implementation | Shell | 2015-08-24 |
+| [openssh-wrapper](https://github.com/bankonme/openssh-wrapper) | Python wrapper around OpenSSH client intended to execute commands on remote servers. | Python | 2015-08-24 |
+| [openssl](https://github.com/bankonme/openssl) | TLS/SSL and crypto library | C | 2016-04-16 |
+| [p2pool.org](https://github.com/bankonme/p2pool.org) | P2Pool.org - Informational site for P2Pool Bitcoin Mining | CSS | 2016-04-15 |
+| [peatio](https://github.com/bankonme/peatio) | An open-source, white label cryptocurrency exchange | Ruby | 2015-09-20 |
+| [potcoin](https://github.com/bankonme/potcoin) | potcoin | — | 2014-07-25 |
+| [python-keepkey](https://github.com/bankonme/python-keepkey) | KeepKey Python client | Python | 2015-09-27 |
+| [raspbian-live-build](https://github.com/bankonme/raspbian-live-build) | Builds Raspberry PI disk images using debian's live-build tool and the Raspian apt repository. | Shell | 2015-08-24 |
+| [RedPhone](https://github.com/bankonme/RedPhone) | A secure calling app for Android. | — | 2014-07-23 |
+| [secure-chat](https://github.com/bankonme/secure-chat) | Secure chat. Uses public/private key encryption for communication between client (browser) and server. | JavaScript | 2015-08-24 |
+| [Sharedcoin](https://github.com/bankonme/Sharedcoin) | Open source coinjoin implementation. More Info https://sharedcoin.com | Java | 2015-02-14 |
+| [tails-greeter](https://github.com/bankonme/tails-greeter) | Tails greeter aimed at Debian Live and Rescatux | Python | 2015-08-24 |
+| [torouter-live](https://github.com/bankonme/torouter-live) | new debian-live based image build system | Shell | 2015-08-24 |
+| [unindexed](https://github.com/bankonme/unindexed) | :mag_right::grey_question: website that irrevocably deletes itself once indexed | JavaScript | 2015-03-22 |
+| [visiprint](https://github.com/bankonme/visiprint) | javascript implementation of OpenSSH ramdomart | JavaScript | 2015-08-24 |
+| [yagna](https://github.com/bankonme/yagna) | An open platform and marketplace for distributed computations | — | 2021-03-17 |
+| [zfs](https://github.com/bankonme/zfs) | ZFS on Linux - the official OpenZFS implementation for Linux. | C | 2018-09-14 |
+| [zksync](https://github.com/bankonme/zksync) | zkSync: trustless scaling and privacy engine for Ethereum | — | 2021-03-22 |
+
+[↑ Back to index](#index)
+
+
 ## bankonme Home
 
 *1 repositories*
@@ -63,6 +141,9 @@ Not linked to a live upstream: bankonme's own work, or forks whose upstream has 
 | Repository | Description | Forked from | Lang | Created |
 |---|---|---|---|---|
 | [.github.io](https://github.com/bankonme/.github.io) | bankonme is a digital environment tailored for cryptocurrency | **original** | — | 2015-04-14 |
+
+[↑ Back to index](#index)
+
 
 ## Ripple / XRP Ledger
 
@@ -104,6 +185,9 @@ Not linked to a live upstream: bankonme's own work, or forks whose upstream has 
 | [validation-tracker](https://github.com/bankonme/validation-tracker) | Monitors ripple validators' logs and stores their ledger validations | [ripple-unmaintained/validation-tracker](https://github.com/ripple-unmaintained/validation-tracker) | JavaScript | 2015-08-27 |
 | [validator-registry-webapp](https://github.com/bankonme/validator-registry-webapp) | Human User Interface for Rippled Validator Registry - Angular.js | [ripple/validator-registry-webapp](https://github.com/ripple/validator-registry-webapp) | JavaScript | 2015-08-27 |
 
+[↑ Back to index](#index)
+
+
 ## Trezor / KeepKey / Hardware Wallets
 
 *15 repositories*
@@ -126,6 +210,9 @@ Not linked to a live upstream: bankonme's own work, or forks whose upstream has 
 | [webwallet](https://github.com/bankonme/webwallet) | myTREZOR: A simple webwallet using TREZOR as a private key storage | [adballar/webwallet](https://github.com/adballar/webwallet) | — | 2014-10-18 |
 | [webwallet-data](https://github.com/bankonme/webwallet-data) | Data repository for webwallet aka myTREZOR | [cyberaa/webwallet-data](https://github.com/cyberaa/webwallet-data) | — | 2014-10-18 |
 
+[↑ Back to index](#index)
+
+
 ## Blockchain.info / My-Wallet
 
 *13 repositories*
@@ -145,6 +232,9 @@ Not linked to a live upstream: bankonme's own work, or forks whose upstream has 
 | [receive_payment_php_demo](https://github.com/bankonme/receive_payment_php_demo) | Blockchain.info Receive Payments API PHP Demo | [blockchain/receive-payments-demos](https://github.com/blockchain/receive-payments-demos) | PHP | 2014-05-13 |
 | [service-my-wallet-v3](https://github.com/bankonme/service-my-wallet-v3) | Blockchain Wallet API V2 | [blockchain/service-my-wallet-v3](https://github.com/blockchain/service-my-wallet-v3) | JavaScript | 2016-08-15 |
 | [Sharedcoin](https://github.com/bankonme/Sharedcoin) | Open source coinjoin implementation. More Info https://sharedcoin.com | fork (upstream gone) | Java | 2015-02-14 |
+
+[↑ Back to index](#index)
+
 
 ## Bitcore / Copay / Insight (BitPay stack)
 
@@ -177,6 +267,9 @@ Not linked to a live upstream: bankonme's own work, or forks whose upstream has 
 | [insight](https://github.com/bankonme/insight) | A MonetaryUnit blockchain API for web wallets. #monetaryunit on Freenode. | [bitpay/insight](https://github.com/bitpay/insight) | JavaScript | 2015-07-31 |
 | [insight-api](https://github.com/bankonme/insight-api) | A bitcoin blockchain API for web wallets | [bitpay/insight-api](https://github.com/bitpay/insight-api) | JavaScript | 2015-07-31 |
 | [multipaper](https://github.com/bankonme/multipaper) | Multi-signature address (P2SH) paper wallet using bitcore | fork (upstream gone) | HTML | 2015-08-24 |
+
+[↑ Back to index](#index)
+
 
 ## BitPay, GoCoin, Coinbase, Coinkite & Payment APIs
 
@@ -240,6 +333,9 @@ Not linked to a live upstream: bankonme's own work, or forks whose upstream has 
 | [wns-resolver](https://github.com/bankonme/wns-resolver) | Netki Digital Currency Wallet Name Resolver Library | **original** | Python | 2015-05-11 |
 | [zencart-plugin](https://github.com/bankonme/zencart-plugin) | Zencart payment plugin for Bitpay.com | [bitpay/zencart-plugin](https://github.com/bitpay/zencart-plugin) | PHP | 2014-05-13 |
 
+[↑ Back to index](#index)
+
+
 ## WordPress / eCommerce Bitcoin Plugins
 
 *14 repositories*
@@ -260,6 +356,9 @@ Not linked to a live upstream: bankonme's own work, or forks whose upstream has 
 | [WalletScript](https://github.com/bankonme/WalletScript) | A php wallet script compatible with digital currencies like Bitcoin, Litecoin, and countless more. | [taieanh/WalletScript](https://github.com/taieanh/WalletScript) | PHP | 2015-01-13 |
 | [wordpress-ecommerce-plugin](https://github.com/bankonme/wordpress-ecommerce-plugin) | WordPress e-commerce plugin | [bitpay/wordpress-ecommerce-plugin](https://github.com/bitpay/wordpress-ecommerce-plugin) | PHP | 2014-05-13 |
 | [www.freedomsponsors.org](https://github.com/bankonme/www.freedomsponsors.org) | Crowdfunding Free Software, one issue at a time. | [freedomsponsors/www.freedomsponsors.org](https://github.com/freedomsponsors/www.freedomsponsors.org) | JavaScript | 2015-09-29 |
+
+[↑ Back to index](#index)
+
 
 ## Mining: Miners, Pools & Stratum
 
@@ -309,6 +408,9 @@ Not linked to a live upstream: bankonme's own work, or forks whose upstream has 
 | [stratum-mining-proxy](https://github.com/bankonme/stratum-mining-proxy) | mining proxy | [bandroidx/stratum-mining-proxy](https://github.com/bandroidx/stratum-mining-proxy) | Python | 2014-11-25 |
 | [xgminer-osx](https://github.com/bankonme/xgminer-osx) | Shell scripts for creating redistributable packages of CGMiner and BFGMiner for Mac OS X | [nwoolls/xgminer-osx](https://github.com/nwoolls/xgminer-osx) | Shell | 2014-12-17 |
 
+[↑ Back to index](#index)
+
+
 ## Live Linux / Secure OS Builds
 
 *37 repositories*
@@ -352,6 +454,9 @@ Not linked to a live upstream: bankonme's own work, or forks whose upstream has 
 | [zenity](https://github.com/bankonme/zenity) | zenity | [GNOME/zenity](https://github.com/GNOME/zenity) | C | 2017-08-11 |
 | [zfs](https://github.com/bankonme/zfs) | ZFS on Linux - the official OpenZFS implementation for Linux. | fork (upstream gone) | C | 2018-09-14 |
 | [zuluCrypt](https://github.com/bankonme/zuluCrypt) | zuluCrypt is a front end to cryptsetup and tcplay and it allows easy management of encrypted block devices | [mhogomchungu/zuluCrypt](https://github.com/mhogomchungu/zuluCrypt) | C | 2015-06-05 |
+
+[↑ Back to index](#index)
+
 
 ## Privacy, Tor, Anonymity & Encrypted Comms
 
@@ -403,6 +508,9 @@ Not linked to a live upstream: bankonme's own work, or forks whose upstream has 
 | [urs](https://github.com/bankonme/urs) | Unique Ring Signatures to sign messages anonymously | [meling/urs](https://github.com/meling/urs) | Go | 2015-08-24 |
 | [visiprint](https://github.com/bankonme/visiprint) | javascript implementation of OpenSSH ramdomart | fork (upstream gone) | JavaScript | 2015-08-24 |
 
+[↑ Back to index](#index)
+
+
 ## Exchanges & Marketplaces
 
 *18 repositories*
@@ -428,6 +536,9 @@ Not linked to a live upstream: bankonme's own work, or forks whose upstream has 
 | [wlox](https://github.com/bankonme/wlox) | Fully functional multi-currency Bitcoin exchange, adaptable to other cryptocurrencies. | [wlox/wlox](https://github.com/wlox/wlox) | — | 2015-04-28 |
 | [yagna](https://github.com/bankonme/yagna) | An open platform and marketplace for distributed computations | fork (upstream gone) | — | 2021-03-17 |
 
+[↑ Back to index](#index)
+
+
 ## Namecoin & Blockchain DNS / Identity
 
 *8 repositories*
@@ -442,6 +553,9 @@ Not linked to a live upstream: bankonme's own work, or forks whose upstream has 
 | [namecoin-core](https://github.com/bankonme/namecoin-core) | Reimplementation of Namecoin on top of the current Bitcoin Core codebase. | [namecoin/namecoin-core](https://github.com/namecoin/namecoin-core) | C++ | 2015-11-24 |
 | [nmcontrol](https://github.com/bankonme/nmcontrol) | Namecoin Control.  Pull requests for dns plugin/service please use the dns-dev branch.  End users and everyone else please use the master branch. | [namecoin/nmcontrol](https://github.com/namecoin/nmcontrol) | Python | 2015-05-17 |
 | [wiki](https://github.com/bankonme/wiki) | Namecoin Wiki "Git" - The Namecoin wiki has moved to: | [namecoin/wiki](https://github.com/namecoin/wiki) | — | 2015-05-17 |
+
+[↑ Back to index](#index)
+
 
 ## Bitcoin Wallets
 
@@ -481,6 +595,9 @@ Not linked to a live upstream: bankonme's own work, or forks whose upstream has 
 | [wallet-ratings](https://github.com/bankonme/wallet-ratings) | Criteria for evaluating Bitcoin wallets' privacy properties. | [OpenBitcoinPrivacyProject/wallet-ratings](https://github.com/OpenBitcoinPrivacyProject/wallet-ratings) | — | 2015-05-23 |
 | [WalletCordova](https://github.com/bankonme/WalletCordova) | GreenAddress.it open source Android (Cordova) client | [greenaddress/WalletCordova](https://github.com/greenaddress/WalletCordova) | — | 2014-10-18 |
 | [wally](https://github.com/bankonme/wally) | Bitcoin SPV wallet client | [bitpay/wally](https://github.com/bitpay/wally) | JavaScript | 2015-08-24 |
+
+[↑ Back to index](#index)
+
 
 ## Bitcoin Core, Libraries & Tools
 
@@ -527,6 +644,9 @@ Not linked to a live upstream: bankonme's own work, or forks whose upstream has 
 | [stealth.js](https://github.com/bankonme/stealth.js) | Javascript module with stealth implementation compatible with bitcoinjs-lib | [darkwallet/stealth.js](https://github.com/darkwallet/stealth.js) | JavaScript | 2015-08-24 |
 | [sx](https://github.com/bankonme/sx) | sx - command line Bitcoin to empower the sysadmin | [Bobalot/sx](https://github.com/Bobalot/sx) | Python | 2014-04-18 |
 | [test-scripts](https://github.com/bankonme/test-scripts) | BitcoindComparisionTool as is run by pull-tester | [TheBlueMatt/test-scripts](https://github.com/TheBlueMatt/test-scripts) | Java | 2015-04-05 |
+
+[↑ Back to index](#index)
+
 
 ## Altcoins, Privacy Coins & Other Chains
 
@@ -579,6 +699,9 @@ Not linked to a live upstream: bankonme's own work, or forks whose upstream has 
 | [zerocash](https://github.com/bankonme/zerocash) | Zerocash protocol implementation for bitcoin. | [marmolejo/zerocash](https://github.com/marmolejo/zerocash) | C++ | 2015-09-20 |
 | [zksync](https://github.com/bankonme/zksync) | zkSync: trustless scaling and privacy engine for Ethereum | fork (upstream gone) | — | 2021-03-22 |
 
+[↑ Back to index](#index)
+
+
 ## General Dev Tools & Frameworks
 
 *34 repositories*
@@ -619,3 +742,10 @@ Not linked to a live upstream: bankonme's own work, or forks whose upstream has 
 | [pyjs](https://github.com/bankonme/pyjs) | Pyjs canonical sources. Start here! | [pyjs/original-pyjs](https://github.com/pyjs/original-pyjs) | Python | 2015-06-10 |
 | [real-time-stocks](https://github.com/bankonme/real-time-stocks) | This repository includes full app code for streaming stock quote data from PHP to a JavaScript HTML5 app.  The PubNub Real-time Network offers a Globally Distributed solution for streaming real-time data to millions of users in less than 0.25 seconds.  This provides developers the capability to utilize the Service Mediation aspect of the PubNub network to stream data over TCP socket connections using WebSockets and other protocols.  This repository is an HTML5 JavaScript and CSS3 example using live real-time data stream from a server.  Where PubNub fits in is in the mediation and brokering of the message stream in real-time to millions of people.  The PubNub Real-time Network provides highly reliable services for real-time data streams.  The PubNub Real-Time Network Build real-time apps quickly and scale them globally. | [pubnub/real-time-stocks](https://github.com/pubnub/real-time-stocks) | HTML | 2016-09-05 |
 | [Websocket-Server](https://github.com/bankonme/Websocket-Server) | A WebSocket server written in Node JS, allows a client to stream captured audio video to a server where it will be recombined into web friendly formats and served privately to the client or published elsewhere, or made into a broadcast stream for live communication | [eXcomm/Websocket-Server](https://github.com/eXcomm/Websocket-Server) | JavaScript | 2015-08-24 |
+
+[↑ Back to index](#index)
+
+
+---
+
+Map of [github.com/bankonme](https://github.com/bankonme), kept at [github.com/cryptoAGI/bankonme](https://github.com/cryptoAGI/bankonme). Why the collection exists: [EXPLANATION.md](EXPLANATION.md).
