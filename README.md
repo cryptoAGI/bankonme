@@ -5,7 +5,8 @@
 | | |
 |---|---|
 | **Source organization** | [github.com/bankonme](https://github.com/bankonme) |
-| **Website** | [bankon.me](http://bankon.me) |
+| **First website** | bankon.me, until 2025; now only in the [Internet Archive (2021-11-30)](https://web.archive.org/web/20211130152831/http://bankon.me/) |
+| **Home today** | [bankon.pythai.net](https://bankon.pythai.net) (bankonOS) |
 | **This map** | [github.com/cryptoAGI/bankonme](https://github.com/cryptoAGI/bankonme) |
 | **Status** | Frozen since 2022-09-04 · snapshot taken 2026-12-11 |
 
@@ -88,4 +89,4 @@ To point to this map from another page or repository:
 
 ---
 
-[github.com/bankonme](https://github.com/bankonme) · [bankon.me](http://bankon.me) · [Explanation](EXPLANATION.md) · [Repository map](REPOMAP.md)
+[github.com/bankonme](https://github.com/bankonme) · [bankon.me (archived 2021-11-30)](https://web.archive.org/web/20211130152831/http://bankon.me/) · [bankon.pythai.net](https://bankon.pythai.net) · [Explanation](EXPLANATION.md) · [Repository map](REPOMAP.md)

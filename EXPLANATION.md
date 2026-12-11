@@ -2,7 +2,7 @@
 
 > *bankon.me — privacy, integrity and security for your personal banking information*
 >
-> Source: [github.com/bankonme](https://github.com/bankonme) · Site: [bankon.me](http://bankon.me) ·
+> Source: [github.com/bankonme](https://github.com/bankonme) · Site: [bankon.me (archived 2021-11-30)](https://web.archive.org/web/20211130152831/http://bankon.me/) · [bankon.pythai.net](https://bankon.pythai.net) ·
 > Map: [REPOMAP.md](REPOMAP.md) · Back to [README](README.md)
 
 `github.com/bankonme` holds 452 public repositories. Most are forks, and a fork
@@ -19,6 +19,11 @@ All dates are UTC, taken from the GitHub API on 2026-12-11
 bankonme started in 2014 with one goal: **solve digital payments without giving
 up the privacy, integrity and security of personal banking information.** That
 sentence is still the organization's description on GitHub.
+
+The first domain, bankon.me, was held until 2025 and now belongs to an unrelated
+site; it survives only in the [Internet Archive (2021-11-30)](https://web.archive.org/web/20211130152831/http://bankon.me/).
+The project's home today is [bankon.pythai.net](https://bankon.pythai.net), as
+[bankonOS](https://github.com/cryptoAGI/bankonOS).
 
 The GitHub organization was the working library behind that goal. The
 repositories are the projects bankonme had to understand to build a
@@ -133,4 +138,4 @@ against the source or rebuild it, use the raw API data in [data/](data/) and
 
 ---
 
-[↑ Back to README](README.md) · [Repository map](REPOMAP.md) · [github.com/bankonme](https://github.com/bankonme) · [bankon.me](http://bankon.me)
+[↑ Back to README](README.md) · [Repository map](REPOMAP.md) · [github.com/bankonme](https://github.com/bankonme) · [bankon.me (archived 2021-11-30)](https://web.archive.org/web/20211130152831/http://bankon.me/) · [bankon.pythai.net](https://bankon.pythai.net)
