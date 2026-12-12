@@ -9,6 +9,8 @@
 | **Home today** | [bankon.pythai.net](https://bankon.pythai.net) (bankonOS) |
 | **This map** | [github.com/cryptoAGI/bankonme](https://github.com/cryptoAGI/bankonme) |
 | **Status** | Frozen since 2022-09-04 · snapshot taken 2026-12-11 |
+| **Made with** | [repomapper](https://github.com/cryptoAGI/repomapper), where this map is a [worked example](https://github.com/cryptoAGI/repomapper/blob/main/USAGE.md#example-1-bankonme) |
+| **Sibling map** | [cryptoAGI/interplanetaryfilesystem](https://github.com/cryptoAGI/interplanetaryfilesystem), the active IPFS archive |
 
 A complete map of all **452 public repositories** in the
 [bankonme](https://github.com/bankonme) GitHub organization. Each entry links to
