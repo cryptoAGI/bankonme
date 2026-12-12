@@ -3,6 +3,10 @@ d=json.load(open(sys.argv[1]+'/data/github-api-repos.json'))
 par={}
 for l in open(sys.argv[1]+'/data/fork-parents.tsv'):
     n,p,s=l.rstrip('\n').split('\t'); par[n]=p
+# Forks of a copy that is gone, traced to the original project that remains (GitHub REST "source", read 2026-12-12)
+via={}
+for l in open(sys.argv[1]+'/data/fork-origins.tsv'):
+    n,gone_copy,root,s=l.rstrip('\n').split('\t'); par[n]=root; via[n]=gone_copy
 CATS=[
 ("Ripple / XRP Ledger",r"ripple|xrp|blobvault|validator|market-maker"),
 ("Trezor / KeepKey / Hardware Wallets",r"trezor|keepkey|udev-rules|cython-hidapi|usbarmory|webwallet"),
@@ -53,8 +57,8 @@ o.append("**This map:** [cryptoAGI/bankonme](https://github.com/cryptoAGI/bankon
 orig=[x for x in rows if x['fork']=='original']
 gone=[x for x in rows if x['fork']!='original' and not x['upstream'] and not x['note']]
 blk=[x for x in rows if x['note']]
-o.append(f"**{len(rows)} public repositories**: {len(orig)} original, {len(rows)-len(orig)} forks, of which {len(gone)} have lost their upstream and {len(blk)} is blocked by GitHub. Created 2014-04-15 (first repo) → 2022-09-04 (last repo); **frozen since**. Snapshot taken 2026-12-11.\n")
-o.append("Every repository name links to its bankonme copy; every *Forked from* entry links to the upstream project.\n")
+o.append(f"**{len(rows)} public repositories**: {len(orig)} original, {len(rows)-len(orig)} forks, of which {len(gone)} have lost their upstream, {len(via)} were forked from a copy that is gone but whose original project remains, and {len(blk)} is blocked by GitHub. Created 2014-04-15 (first repo) → 2022-09-04 (last repo); **frozen since**. Snapshot taken 2026-12-11.\n")
+o.append("Every repository name links to its bankonme copy; every *Forked from* entry links to the upstream project, or to the original project when the copy it was forked from is gone.\n")
 o.append("## Index\n")
 o.append("| Category | Repos |\n|---|---:|")
 for c in order:
@@ -83,7 +87,7 @@ for c in order:
     o.append(f"\n## {c}\n\n*{len(sub)} repositories*\n")
     o.append("| Repository | Description | Forked from | Lang | Created |\n|---|---|---|---|---|")
     for x in sub:
-        up=f"[{x['upstream']}](https://github.com/{x['upstream']})" if x['upstream'] else ('**original**' if x['fork']=='original' else (x['note'] if x['note'] else 'fork (upstream gone)'))
+        up=f"[{x['upstream']}](https://github.com/{x['upstream']})"+(f" (via {via[x['name']]}, gone)" if x['name'] in via else '') if x['upstream'] else ('**original**' if x['fork']=='original' else (x['note'] if x['note'] else 'fork (upstream gone)'))
         o.append(f"| [{x['name']}]({x['url']}) | {x['description'] or '—'} | {up} | {x['language'] or '—'} | {x['created']} |")
     o.append("\n[↑ Back to index](#index)\n")
 o.append("\n---\n\nMap of [github.com/bankonme](https://github.com/bankonme), kept at [github.com/cryptoAGI/bankonme](https://github.com/cryptoAGI/bankonme). Why the collection exists: [EXPLANATION.md](EXPLANATION.md).")

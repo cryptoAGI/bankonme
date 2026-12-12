@@ -8,7 +8,7 @@
 | **First website** | bankon.me, until 2025; now only in the [Internet Archive (2021-11-30)](https://web.archive.org/web/20211130152831/http://bankon.me/) |
 | **Home today** | [bankon.pythai.net](https://bankon.pythai.net) (bankonOS) |
 | **This map** | [github.com/cryptoAGI/bankonme](https://github.com/cryptoAGI/bankonme) |
-| **Status** | Frozen since 2022-09-04 · snapshot taken 2026-12-11 |
+| **Status** | Frozen since 2022-09-04 · snapshot taken 2026-12-11, upstreams rechecked 2026-12-12 |
 | **Made with** | [repomapper](https://github.com/cryptoAGI/repomapper), where this map is a [worked example](https://github.com/cryptoAGI/repomapper/blob/main/USAGE.md#example-1-bankonme) |
 | **Sibling map** | [cryptoAGI/interplanetaryfilesystem](https://github.com/cryptoAGI/interplanetaryfilesystem), the active IPFS archive |
 
@@ -49,7 +49,8 @@ the collection has been frozen since. → [Full explanation](EXPLANATION.md)
 | **452** | public repositories |
 | **23** | bankonme originals ([list](REPOMAP.md#original-repositories)) |
 | **429** | forks |
-| **58** | forks whose upstream is gone: possibly the last public copies ([list](REPOMAP.md#forks-that-outlived-their-upstream)) |
+| **14** | forks whose upstream is gone: possibly the last public copies ([list](REPOMAP.md#forks-that-outlived-their-upstream)) |
+| **44** | forks of a copy that is gone, whose original project remains |
 | **1** | fork blocked by GitHub since 2016-03-07: [cgminer-binaries](REPOMAP.md#blocked-by-github) |
 
 ### Categories

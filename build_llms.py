@@ -39,6 +39,7 @@ o.append("This file is a historical reference for machines. Facts below are comp
 o.append("## Key facts\n")
 o += [f"- Repositories: {len(R)} ({len(orig)} original, {forks} forks)",
       f"- Forks whose upstream project was deleted from GitHub: {len(gone)} (the bankonme copy may be the last public one)",
+      f"- Forks of a copy that is gone, whose original project remains: {sum(1 for r in R if r.get('v'))}",
       f"- Forks blocked by GitHub: {len(blocked)} ({', '.join(r['n'] for r in blocked)}, terms of service, since 2016-03-07)",
       f"- First repository: bitcoinz, 2014-04-15 16:55:44 UTC, four minutes after the organization was created (16:51:31 UTC); "
       f"{sum(1 for r in R if r['cr'] == first['cr'])} repositories were created that first day",
@@ -60,7 +61,7 @@ o.append(f"\n## Blocked by GitHub ({len(blocked)})\n")
 o += [line(r) + "; blocked under GitHub's terms of service since 2016-03-07, upstream unreadable" for r in blocked]
 o.append("\n## Data\n")
 o += [f"- [repos.json]({RAW}/site/repos.json): every repository as one JSON object per line. Fields: "
-      "n name, c category, d description, o original (true) or fork, u upstream owner/name (empty when deleted), "
+      "n name, c category, d description, o original (true) or fork, u upstream owner/name (the original project when v is set; empty when deleted), v the copy it was forked from when that is gone, "
       "l language, cr created (YYYY-MM-DD), p last push (inherited from upstream for forks), s stars, b blocked by GitHub",
       f"- [bankonme-repomap.csv]({RAW}/bankonme-repomap.csv): the same data as CSV, with full URLs",
       f"- [REPOMAP.md]({MAP}/blob/main/REPOMAP.md): the human-readable map by category",

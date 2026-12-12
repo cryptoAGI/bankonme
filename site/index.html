@@ -16,7 +16,7 @@
 </nav>
 <h1>bankonme: 452 repositories, mapped</h1>
 <p>Every public repository in <a href="https://github.com/bankonme">github.com/bankonme</a>, an archive of early Bitcoin, payments, privacy and secure-OS code collected from 2014 to 2022 and frozen since. Tiles are repositories; orange tiles are bankonme's own.</p>
-<div class="figs" id="figs"><div><b>452</b><span>repositories</span></div><div><b>23</b><span>original</span></div><div><b>429</b><span>forks</span></div><div><b>58</b><span>forks whose upstream is gone</span></div><div><b>1</b><span>blocked by GitHub</span></div><div><b>2014–2022</b><span>active years</span></div></div>
+<div class="figs" id="figs"><div><b>452</b><span>repositories</span></div><div><b>23</b><span>original</span></div><div><b>429</b><span>forks</span></div><div><b>14</b><span>forks whose upstream is gone</span></div><div><b>1</b><span>blocked by GitHub</span></div><div><b>2014–2022</b><span>active years</span></div></div>
 </div></header>
 <section class="band" id="stacks"><div class="in">
 <h2>The stacks</h2>
@@ -84,7 +84,7 @@ document.querySelector('thead').addEventListener('click',e=>{const t=e.target.cl
 $('#map').addEventListener('click',e=>{const h=e.target.closest('button.h');if(!h)return;const c=h.parentElement.dataset.c;set({cat:st.cat===c?'':c});
   if(st.cat)$('#catalogue').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
 const tip=$('#tip');
-const show=(a,x,y)=>{const r=R.find(r=>r.n===a.dataset.n);if(!r)return;tip.innerHTML=`<b>${esc(r.n)}</b>${esc(r.d)||'No description'}${r.u?`<br>Forked from ${esc(r.u)}`:(r.b?'<br>Blocked by GitHub since 2016-03-07':'')}`;tip.style.display='block';
+const show=(a,x,y)=>{const r=R.find(r=>r.n===a.dataset.n);if(!r)return;tip.innerHTML=`<b>${esc(r.n)}</b>${esc(r.d)||'No description'}${r.u?`<br>Forked from ${esc(r.u)}${r.v?' (via '+esc(r.v)+', gone)':''}`:(r.b?'<br>Blocked by GitHub since 2016-03-07':'')}`;tip.style.display='block';
   const w=tip.offsetWidth,h=tip.offsetHeight;tip.style.left=Math.min(x+14,innerWidth-w-8)+'px';tip.style.top=(y+h+20>innerHeight?y-h-14:y+16)+'px'};
 $('#map').addEventListener('mouseover',e=>{const a=e.target.closest('.tiles a');if(a)show(a,e.clientX,e.clientY)});
 $('#map').addEventListener('mousemove',e=>{const a=e.target.closest('.tiles a');if(a)show(a,e.clientX,e.clientY);else tip.style.display='none'});

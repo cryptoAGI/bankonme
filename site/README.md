@@ -7,7 +7,7 @@ The frozen map of all 452 repositories in [github.com/bankonme](https://github.c
 |---|---|---|
 | [index.html](index.html) | people | The map: one tile per repository by category, and a searchable catalogue |
 | [repomap.css](repomap.css) | people | The page's styles |
-| [llms.txt](llms.txt) | machines | Historical reference in the [llms.txt](https://llmstxt.org) format: key facts, timeline, categories, the 23 originals, the 58 forks whose upstream was deleted, and the data fields |
+| [llms.txt](llms.txt) | machines | Historical reference in the [llms.txt](https://llmstxt.org) format: key facts, timeline, categories, the 23 originals, the 14 forks whose upstream was deleted, and the data fields |
 | [repos.json](repos.json) | machines | Every repository, one JSON object per line |
 | [repos.js](repos.js) | the page | The same data as a script, so `index.html` also works opened straight from disk (`file://`), where browsers block `fetch()` |
 
