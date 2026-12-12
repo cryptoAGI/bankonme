@@ -21,9 +21,11 @@ the bankonme copy and to the project it was forked from, so you can go either wa
 | **[EXPLANATION.md](EXPLANATION.md)** | What bankonme is, how the collection connects to bankonmeOS, and its four phases from 2014 to 2022, read from the timestamps |
 | **[REPOMAP.md](REPOMAP.md)** | The map: 15 categories, original repositories, and forks that outlived their upstream |
 | **[bankonme-repomap.csv](bankonme-repomap.csv)** | The same data as a spreadsheet |
-| **[site/](site/index.html)** | A searchable, browsable version (`index.html` + `repos.json`) |
+| **[site/](site/README.md)** | A searchable, browsable version: `index.html` + `repomap.css`, with `repos.json` / `repos.js` |
+| **[llms.txt](llms.txt)** | The historical reference for machines, in the [llms.txt](https://llmstxt.org) format (also in `site/`) |
 | **[data/](data/)** | The unmodified GitHub API snapshot the map was built from |
 | **[build_repomap.py](build_repomap.py)** | Rebuilds the map offline: `python3 build_repomap.py .` |
+| **[build_llms.py](build_llms.py)** | Rebuilds `llms.txt` from `site/repos.json`: `python3 build_llms.py site` |
 
 ## In brief
 
