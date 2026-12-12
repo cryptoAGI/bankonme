@@ -23,7 +23,7 @@ sentence is still the organization's description on GitHub.
 The first domain, bankon.me, was held until 2025 and now belongs to an unrelated
 site; it survives only in the [Internet Archive (2021-11-30)](https://web.archive.org/web/20211130152831/http://bankon.me/).
 The project's home today is [bankon.pythai.net](https://bankon.pythai.net), as
-[bankonOS](https://github.com/cryptoAGI/bankonOS).
+[bankonOS](https://bankon.pythai.net).
 
 The GitHub organization was the working library behind that goal. The
 repositories are the projects bankonme had to understand to build a
