@@ -92,6 +92,11 @@ To point to this map from another page or repository:
 <a href="https://github.com/cryptoAGI/bankonme">bankonme repository map</a>: all 452 repositories of <a href="https://github.com/bankonme">github.com/bankonme</a>, frozen 2026-12-11
 ```
 
+## License
+
+[BANKON](LICENSE): this map is [MIT](LICENSE.MIT). The BANKON name and marks are reserved. The mapped
+repositories are not covered; each keeps its own licence.
+
 ---
 
 [github.com/bankonme](https://github.com/bankonme) · [bankon.me (archived 2021-11-30)](https://web.archive.org/web/20211130152831/http://bankon.me/) · [bankon.pythai.net](https://bankon.pythai.net) · [Explanation](EXPLANATION.md) · [Repository map](REPOMAP.md)
